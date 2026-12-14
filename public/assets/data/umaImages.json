@@ -7678,7 +7678,7 @@
     ]
   },
   {
-    "game_id": null,
+    "game_id": 1101,
     "web_id": 10030,
     "images": [
       {
@@ -7952,6 +7952,16 @@
         ],
         "label": "勝負服",
         "label_en": "Racewear"
+      },
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6be352c6937b4b8280bbacca6da538a7/daringheart_03.png",
+            "uploaded": "2026-05-27"
+          }
+        ],
+        "label": "原案",
+        "label_en": "Concept Art"
       },
       {
         "images": [
@@ -8948,6 +8958,16 @@
       {
         "images": [
           {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/65d1d89617574bf69236c6e1b2ee5fd4/currenbouquetdor_03.png",
+            "uploaded": "2026-06-26"
+          }
+        ],
+        "label": "原案",
+        "label_en": "Concept Art"
+      },
+      {
+        "images": [
+          {
             "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/9df9dc0dcf974cfeac805551fc005fa6/currenbouquetdor_04.png",
             "uploaded": "2026-02-22"
           }
@@ -9352,6 +9372,16 @@
         ],
         "label": "勝負服",
         "label_en": "Racewear"
+      },
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/f631708b60784036a910b691eb902ef9/reddesire_03.png",
+            "uploaded": "2026-05-27"
+          }
+        ],
+        "label": "原案",
+        "label_en": "Concept Art"
       }
     ]
   },
@@ -9410,6 +9440,16 @@
         ],
         "label": "勝負服",
         "label_en": "Racewear"
+      },
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3ddc9684c1974bbfb5a032b02c6ba63f/kiseki_03.png",
+            "uploaded": "2026-08-22"
+          }
+        ],
+        "label": "原案",
+        "label_en": "Concept Art"
       }
     ]
   },
@@ -9604,6 +9644,120 @@
           {
             "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b97bc43bd3e74cf69ca608798591f7c0/epiphaneia_02.png",
             "uploaded": "2026-02-22"
+          }
+        ],
+        "label": "勝負服",
+        "label_en": "Racewear"
+      },
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3cba8c8d4bda4e28af84933c6c22e191/epiphaneia_03.png",
+            "uploaded": "2026-08-22"
+          }
+        ],
+        "label": "原案",
+        "label_en": "Concept Art"
+      }
+    ]
+  },
+  {
+    "game_id": 1148,
+    "web_id": 10411,
+    "images": [
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/8ac0c410ad7a420db16a5b805bf05819/titleholder_01.png",
+            "uploaded": "2026-06-21"
+          }
+        ],
+        "label": "制服",
+        "label_en": "Uniform"
+      },
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/472ef26323ee4114a0494367e1427a57/titleholder_02.png",
+            "uploaded": "2026-06-21"
+          }
+        ],
+        "label": "勝負服",
+        "label_en": "Racewear"
+      }
+    ]
+  },
+  {
+    "game_id": null,
+    "web_id": 10412,
+    "images": [
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0a9a194156a14806a64bd462f090e0b3/genuine_01.png",
+            "uploaded": "2026-08-21"
+          }
+        ],
+        "label": "制服",
+        "label_en": "Uniform"
+      }
+    ]
+  },
+  {
+    "game_id": 1149,
+    "web_id": 10413,
+    "images": [
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cdd4f4716ab048fc959251f28ed80ced/phalaenopsis_01.png",
+            "uploaded": "2026-08-22"
+          }
+        ],
+        "label": "制服",
+        "label_en": "Uniform"
+      },
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ee9ba12e58864b71ae136f5dc2d0a89e/phalaenopsis_02.png",
+            "uploaded": "2026-08-22"
+          }
+        ],
+        "label": "勝負服",
+        "label_en": "Racewear"
+      },
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7e4bcaf81c66463c8e5414197da74914/phalaenopsis_03.png",
+            "uploaded": "2026-09-27"
+          }
+        ],
+        "label": "原案",
+        "label_en": "Concept Art"
+      }
+    ]
+  },
+  {
+    "game_id": 1146,
+    "web_id": 10414,
+    "images": [
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ba860d05635f417b89e735122b64138b/efforia_01.png",
+            "uploaded": "2026-08-22"
+          }
+        ],
+        "label": "制服",
+        "label_en": "Uniform"
+      },
+      {
+        "images": [
+          {
+            "image": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b6ddcc1371cb4cb79daec89a21446055/efforia_02.png",
+            "uploaded": "2026-08-22"
           }
         ],
         "label": "勝負服",

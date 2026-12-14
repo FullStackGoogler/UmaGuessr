@@ -26,8 +26,8 @@ async function loadData() {
     // migrateLocalStorage();
     try {
         const [infoRes, imgRes] = await Promise.all([
-            fetch('/assets/data/characterInfos.json'),
-            fetch('/assets/data/characterImages.json')
+            fetch('/assets/data/umaInfos.json'),
+            fetch('/assets/data/umaImages.json')
         ]);
         allChars = await infoRes.json();
         allImages = await imgRes.json();

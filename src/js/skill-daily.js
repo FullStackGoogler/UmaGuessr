@@ -1,10 +1,12 @@
-import { getTodayKeyEST, seededShuffle, normalize, buildEmojiRow } from '../shared/script.js';
+import { getTodayKeyEST, normalize, buildEmojiRow, showDataError } from '../shared/script.js';
+import { resolveDaily, modeConfig, loadDailyHistory } from '../shared/pools.js';
 import { initTopbar } from '../shared/topbar.js';
 import { initFooter } from '../shared/footer.js';
 
 // ─── STATE ────────────────────────────────────────────────────────────────────
 
 let allSkills = [];
+let dailyHistory = null; // null = couldn't be loaded
 let currentSkill = null;
 let attempt = 0;
 let selectedGuess = '';
@@ -17,8 +19,6 @@ let revealOrder = []; // seeded order of letter indices to reveal
 const MAX_ATTEMPTS = 6;
 const SKILL_DAILY_KEY = 'umaguessr_skill_daily';
 const SKILL_STATS_KEY = 'umaguessr_skill_stats';
-const SKILL_START_DATE = '2026-06-24T12:00:00Z';
-const SKILL_CYCLE_LENGTH = 557; //TODO: Better implementation, will require a change in the algorithm
 
 // Percentage of letters to reveal after each failed guess (index = attempt number)
 const REVEAL_PERCENTAGES = [0, 0.16, 0.34, 0.51, 0.67, 0.85];
@@ -27,21 +27,19 @@ const REVEAL_PERCENTAGES = [0, 0.16, 0.34, 0.51, 0.67, 0.85];
 
 async function loadData() {
     try {
-        const res = await fetch('/assets/data/skills.json');
+        const [res, historyData] = await Promise.all([
+            fetch('/assets/data/skills.json'),
+            loadDailyHistory()
+        ]);
         const raw = await res.json();
-        allSkills = raw.filter(s =>
-            s.grade_value !== 0 &&
-            s.skill_category !== 101 &&
-            s.grade_value !== -500
-        );
+        dailyHistory = historyData;
+        allSkills = raw.filter(modeConfig('skill').filter); // same filter the Action uses to build the pool (src/shared/pools.js)
 
         document.getElementById('loading').style.display = 'none';
         checkSkillDailyStatus();
         autoStart();
     } catch (e) {
-        document.getElementById('loading').style.display = 'none';
-        document.getElementById('error').style.display = 'block';
-        document.getElementById('error').textContent = 'Could not load skill data.';
+        showDataError('Could not load skill data.');
     }
 }
 
@@ -61,10 +59,7 @@ function autoStart() {
 // ─── SKILL DAILY LOGIC ────────────────────────────────────────────────────────
 
 function getDailySkill() {
-    const key = getTodayKeyEST();
-    const days = Math.floor((new Date(key + 'T12:00:00Z') - new Date(SKILL_START_DATE)) / 86400000);
-    const shuffled = seededShuffle(allSkills.slice(0, SKILL_CYCLE_LENGTH), Math.floor(days / SKILL_CYCLE_LENGTH) + 1);
-    return shuffled[days % SKILL_CYCLE_LENGTH];
+    return resolveDaily(modeConfig('skill'), allSkills, dailyHistory, getTodayKeyEST());
 }
 
 function checkSkillDailyStatus() {
@@ -136,6 +131,7 @@ function getMaskedName(skill, attemptNum) {
 function startSkillDaily() {
     gameMode = 'daily';
     currentSkill = getDailySkill();
+    if (!currentSkill) return showDataError("Could not find today's skill. Please try again later.");
     beginGame();
 }
 
@@ -172,6 +168,7 @@ function showCompletedSkillDaily() {
     const saved = getSkillDailySave();
     gameMode = 'daily';
     currentSkill = getDailySkill();
+    if (!currentSkill) return showDataError("Could not find today's skill. Please try again later.");
     revealOrder = getRevealOrder(currentSkill);
     attempt = saved.won ? saved.attemptNum - 1 : MAX_ATTEMPTS - 1;
     lastWonAttempt = saved.won ? saved.attemptNum : -1;
@@ -356,13 +353,13 @@ function showResult(correct, isReplay = false) {
     if (shareBtn) shareBtn.addEventListener('click', shareResult);
 
     const playUmaBtn = document.getElementById('play-uma-btn');
-    if (playUmaBtn) playUmaBtn.addEventListener('click', () => { window.location.href = '/uma.html'; });
+    if (playUmaBtn) playUmaBtn.addEventListener('click', () => { window.location.href = '/uma'; });
 
     const playSupportBtn = document.getElementById('play-support-btn');
-    if (playSupportBtn) playSupportBtn.addEventListener('click', () => { window.location.href = '/support.html'; });
+    if (playSupportBtn) playSupportBtn.addEventListener('click', () => { window.location.href = '/support'; });
 
     const playInfiniteBtn = document.getElementById('play-infinite-btn');
-    if (playInfiniteBtn) playInfiniteBtn.addEventListener('click', () => { window.location.href = '/skill.html?mode=infinite'; });
+    if (playInfiniteBtn) playInfiniteBtn.addEventListener('click', () => { window.location.href = '/skill?mode=infinite'; });
 }
 
 function getUmaDailySave() {

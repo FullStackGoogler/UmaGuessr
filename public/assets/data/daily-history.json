@@ -1,0 +1,2171 @@
+[
+  {
+    "date": "2026-05-05",
+    "uma": "Sounds of Earth",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1102,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-06",
+    "uma": "Tanino Gimlet",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1084,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-07",
+    "uma": "Fenomeno",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1127,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-08",
+    "uma": "Tamamo Cross",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1021,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-09",
+    "uma": "Symboli Kris S",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1083,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-10",
+    "uma": "Durandal",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1121,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-11",
+    "uma": "King Halo",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1061,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-12",
+    "uma": "Matikanetannhauser",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1062,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-13",
+    "uma": "Maruzensky",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1004,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-14",
+    "uma": "Sirius Symboli",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1070,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-15",
+    "uma": "Mihono Bourbon",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1026,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-16",
+    "uma": "Silence Suzuka",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1002,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-17",
+    "uma": "Tosen Jordan",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1048,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-18",
+    "uma": "Aston Machan",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1087,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-19",
+    "uma": "Cheval Grand",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1089,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-20",
+    "uma": "Daitaku Helios",
+    "support-card": null,
+    "skill": null,
+    "uma_id": 1065,
+    "support_card_id": null,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-21",
+    "uma": "Dantsu Flame",
+    "support-card": "[The Will to Overtake] Satono Diamond",
+    "skill": null,
+    "uma_id": 1092,
+    "support_card_id": 30029,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-22",
+    "uma": "Katsuragi Ace",
+    "support-card": "[Tracen Academy] Riko Kashimoto",
+    "skill": null,
+    "uma_id": 1104,
+    "support_card_id": 10060,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-23",
+    "uma": "Jungle Pocket",
+    "support-card": "[An Annoying Supervisor] Vodka",
+    "skill": null,
+    "uma_id": 1094,
+    "support_card_id": 20039,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-24",
+    "uma": "Yukino Bijin",
+    "support-card": "[Special Dreamers!] Satono Diamond",
+    "skill": null,
+    "uma_id": 1029,
+    "support_card_id": 30088,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-25",
+    "uma": "Orfevre",
+    "support-card": "[Strict Shopper] Narita Taishin",
+    "skill": null,
+    "uma_id": 1115,
+    "support_card_id": 30073,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-26",
+    "uma": "Lucky Lilac",
+    "support-card": "[Tracen Academy] Kawakami Princess",
+    "skill": null,
+    "uma_id": 1130,
+    "support_card_id": 10063,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-27",
+    "uma": "Smart Falcon",
+    "support-card": "[Tracen Academy] Oguri Cap",
+    "skill": null,
+    "uma_id": 1046,
+    "support_card_id": 10005,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-28",
+    "uma": "Duramente",
+    "support-card": "[Peak Sakura Season] Sakura Chiyono O",
+    "skill": null,
+    "uma_id": 1108,
+    "support_card_id": 30038,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-29",
+    "uma": "Rice Shower",
+    "support-card": "[Princess Bride] Kawakami Princess",
+    "skill": null,
+    "uma_id": 1030,
+    "support_card_id": 30039,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-30",
+    "uma": "Satono Crown",
+    "support-card": "[Run(my)way] Gold City",
+    "skill": null,
+    "uma_id": 1088,
+    "support_card_id": 30014,
+    "skill_id": null
+  },
+  {
+    "date": "2026-05-31",
+    "uma": "Kiseki",
+    "support-card": "[Tracen Academy] Satono Diamond",
+    "skill": null,
+    "uma_id": 1137,
+    "support_card_id": 10056,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-01",
+    "uma": "Taiki Shuttle",
+    "support-card": "[Planned Perfection] Riko Kashimoto",
+    "skill": null,
+    "uma_id": 1010,
+    "support_card_id": 30036,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-02",
+    "uma": "Still in Love",
+    "support-card": "[Foolproof Plan] Seiun Sky",
+    "skill": null,
+    "uma_id": 1097,
+    "support_card_id": 30008,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-03",
+    "uma": "Believe",
+    "support-card": "[Make! Some! NOISE!] Daitaku Helios",
+    "skill": null,
+    "uma_id": 1095,
+    "support_card_id": 30071,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-04",
+    "uma": "Almond Eye",
+    "support-card": "[Tonight, We Waltz] King Halo",
+    "skill": null,
+    "uma_id": 1129,
+    "support_card_id": 30056,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-05",
+    "uma": "Calstone Light O",
+    "support-card": "[Tracen Academy] Mejiro Dober",
+    "skill": null,
+    "uma_id": 1120,
+    "support_card_id": 10046,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-06",
+    "uma": "Kitasan Black",
+    "support-card": "[Tracen Academy] Eishin Flash",
+    "skill": null,
+    "uma_id": 1068,
+    "support_card_id": 10038,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-07",
+    "uma": "Seiun Sky",
+    "support-card": "[Experimental Studies on Subject A] Agnes Tachyon",
+    "skill": null,
+    "uma_id": 1020,
+    "support_card_id": 20012,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-08",
+    "uma": "Tsurumaru Tsuyoshi",
+    "support-card": "[BNWinner!] Winning Ticket",
+    "skill": null,
+    "uma_id": 1073,
+    "support_card_id": 30012,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-09",
+    "uma": "Narita Taishin",
+    "support-card": "[Tracen Academy] Haru Urara",
+    "skill": null,
+    "uma_id": 1050,
+    "support_card_id": 10020,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-10",
+    "uma": "Mejiro Dober",
+    "support-card": "[A Marvelous ☆ Plan] Marvelous Sunday",
+    "skill": null,
+    "uma_id": 1059,
+    "support_card_id": 20015,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-11",
+    "uma": "Ines Fujin",
+    "support-card": "[Fighting for Fortune] Meisho Doto",
+    "skill": null,
+    "uma_id": 1031,
+    "support_card_id": 20017,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-12",
+    "uma": "Gentildonna",
+    "support-card": "[Little by Little] Mejiro Bright",
+    "skill": null,
+    "uma_id": 1116,
+    "support_card_id": 30087,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-13",
+    "uma": "Fuji Kiseki",
+    "support-card": "[Escorte Étoile] Sirius Symboli",
+    "skill": null,
+    "uma_id": 1005,
+    "support_card_id": 30091,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-14",
+    "uma": "Transcend",
+    "support-card": "[Grma, Ramen ♪] Fine Motion",
+    "skill": null,
+    "uma_id": 1080,
+    "support_card_id": 20037,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-15",
+    "uma": "Dream Journey",
+    "support-card": "[Enchaînement] Symboli Rudolf",
+    "skill": null,
+    "uma_id": 1119,
+    "support_card_id": 30090,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-16",
+    "uma": "North Flight",
+    "support-card": "[Wild Rider] Vodka",
+    "skill": null,
+    "uma_id": 1082,
+    "support_card_id": 30005,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-17",
+    "uma": "Curren Chan",
+    "support-card": "[Tracen Academy] Yukino Bijin",
+    "skill": null,
+    "uma_id": 1038,
+    "support_card_id": 10034,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-18",
+    "uma": "Symboli Rudolf",
+    "support-card": "[Passing the Dream On] Team Sirius",
+    "skill": null,
+    "uma_id": 1017,
+    "support_card_id": 30081,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-19",
+    "uma": "Hishi Amazon",
+    "support-card": "[Fire at My Heels] Kitasan Black",
+    "skill": null,
+    "uma_id": 1012,
+    "support_card_id": 30028,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-20",
+    "uma": "Biwa Hayahide",
+    "support-card": "[The Brightest Star in Japan!] Special Week",
+    "skill": null,
+    "uma_id": 1023,
+    "support_card_id": 30001,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-21",
+    "uma": "Yamanin Zephyr",
+    "support-card": "[Tracen Academy] Winning Ticket",
+    "skill": null,
+    "uma_id": 1078,
+    "support_card_id": 10016,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-22",
+    "uma": "Agnes Tachyon",
+    "support-card": "[My Thoughts, My Desires] Mejiro Dober",
+    "skill": null,
+    "uma_id": 1032,
+    "support_card_id": 30041,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-23",
+    "uma": "Loves Only You",
+    "support-card": "[Tracen Academy] Yaeno Muteki",
+    "skill": null,
+    "uma_id": 1132,
+    "support_card_id": 10058,
+    "skill_id": null
+  },
+  {
+    "date": "2026-06-24",
+    "uma": "Stay Gold",
+    "support-card": "[At the End of the Day] Special Week",
+    "skill": "Bountiful Harvest",
+    "uma_id": 1135,
+    "support_card_id": 20043,
+    "skill_id": 110561
+  },
+  {
+    "date": "2026-06-25",
+    "uma": "Air Shakur",
+    "support-card": "[Pal-Assisted Training] Mihono Bourbon",
+    "skill": "Sprint Corners ○",
+    "uma_id": 1036,
+    "support_card_id": 20009,
+    "skill_id": 200972
+  },
+  {
+    "date": "2026-06-26",
+    "uma": "Gold City",
+    "support-card": "[A Fan's Joy] Agnes Digital",
+    "skill": "Clear Heart",
+    "uma_id": 1040,
+    "support_card_id": 30085,
+    "skill_id": 10451
+  },
+  {
+    "date": "2026-06-27",
+    "uma": "Admire Vega",
+    "support-card": "[Searching for Unseen Sights] Silence Suzuka",
+    "skill": "Chukyo Racecourse ◎",
+    "uma_id": 1033,
+    "support_card_id": 30076,
+    "skill_id": 200071
+  },
+  {
+    "date": "2026-06-28",
+    "uma": "Rhein Kraft",
+    "support-card": "[Hometown Cheers] Yukino Bijin",
+    "skill": "Shrewd Step",
+    "uma_id": 1109,
+    "support_card_id": 30031,
+    "skill_id": 201332
+  },
+  {
+    "date": "2026-06-29",
+    "uma": "Admire Groove",
+    "support-card": "[Piece of Mind] Super Creek",
+    "skill": "Fast-Paced",
+    "uma_id": 1118,
+    "support_card_id": 30016,
+    "skill_id": 200542
+  },
+  {
+    "date": "2026-06-30",
+    "uma": "Espoir City",
+    "support-card": "[Tracen Academy] Sasami Anshinzawa",
+    "skill": "Hanshin Racecourse ○",
+    "uma_id": 1081,
+    "support_card_id": 10074,
+    "skill_id": 200052
+  },
+  {
+    "date": "2026-07-01",
+    "uma": "Mayano Top Gun",
+    "support-card": "[Tracen Academy] Taiki Shuttle",
+    "skill": "Niigata Racecourse ×",
+    "uma_id": 1024,
+    "support_card_id": 10008,
+    "skill_id": 200113
+  },
+  {
+    "date": "2026-07-02",
+    "uma": "Sweep Tosho",
+    "support-card": "[Paint the Sky Red] Seiun Sky",
+    "skill": "Position Pilfer",
+    "uma_id": 1044,
+    "support_card_id": 30055,
+    "skill_id": 200592
+  },
+  {
+    "date": "2026-07-03",
+    "uma": "Yaeno Muteki",
+    "support-card": "[Trainers' Teamwork] Trainer Kiryuin",
+    "skill": "Winter Runner ○",
+    "uma_id": 1072,
+    "support_card_id": 20021,
+    "skill_id": 200202
+  },
+  {
+    "date": "2026-07-04",
+    "uma": "K.S. Miracle",
+    "support-card": "[Nothing Hard Work Can't Solve!] Daiwa Scarlet",
+    "skill": "Acceleration",
+    "uma_id": 1093,
+    "support_card_id": 20002,
+    "skill_id": 201062
+  },
+  {
+    "date": "2026-07-05",
+    "uma": "Mejiro Ryan",
+    "support-card": "[Full-Blown Tantrum] Winning Ticket",
+    "skill": "Late Surger Straightaways ○",
+    "uma_id": 1027,
+    "support_card_id": 30046,
+    "skill_id": 201382
+  },
+  {
+    "date": "2026-07-06",
+    "uma": "Seeking the Pearl",
+    "support-card": "[Beyond This Shining Moment] Silence Suzuka",
+    "skill": "Sapporo Racecourse ○",
+    "uma_id": 1042,
+    "support_card_id": 30002,
+    "skill_id": 200082
+  },
+  {
+    "date": "2026-07-07",
+    "uma": "Verxina",
+    "support-card": "[Now Dat's What I Call Grilled Squid!] Tamamo Cross",
+    "skill": "Eternal Moments",
+    "uma_id": 1090,
+    "support_card_id": 20022,
+    "skill_id": 110181
+  },
+  {
+    "date": "2026-07-08",
+    "uma": "Ikuno Dictus",
+    "support-card": "[Tracen Academy] Meisho Doto",
+    "skill": "Flustered Late Surgers",
+    "uma_id": 1063,
+    "support_card_id": 10045,
+    "skill_id": 200901
+  },
+  {
+    "date": "2026-07-09",
+    "uma": "Hishi Miracle",
+    "support-card": "[The Perfect Morning Greeting!] Sakura Bakushin O",
+    "skill": "Running Idle",
+    "uma_id": 1106,
+    "support_card_id": 20042,
+    "skill_id": 200521
+  },
+  {
+    "date": "2026-07-10",
+    "uma": "Mr. C.B.",
+    "support-card": "[Tracen Academy] Agnes Tachyon",
+    "skill": "Oi Racecourse ○",
+    "uma_id": 1057,
+    "support_card_id": 10036,
+    "skill_id": 200952
+  },
+  {
+    "date": "2026-07-11",
+    "uma": "No Reason",
+    "support-card": "[Cutie Pie with Shining Eyes] Curren Chan",
+    "skill": "Shifting Gears",
+    "uma_id": 1096,
+    "support_card_id": 30068,
+    "skill_id": 201052
+  },
+  {
+    "date": "2026-07-12",
+    "uma": "Mejiro Ramonu",
+    "support-card": "[Winning Dream] Silence Suzuka",
+    "skill": "Straight Descent",
+    "uma_id": 1086,
+    "support_card_id": 30062,
+    "skill_id": 201342
+  },
+  {
+    "date": "2026-07-13",
+    "uma": "Air Messiah",
+    "support-card": "[Mini☆Vacation] Daiwa Scarlet",
+    "skill": "Unyielding Spirit",
+    "uma_id": 1111,
+    "support_card_id": 30047,
+    "skill_id": 201072
+  },
+  {
+    "date": "2026-07-14",
+    "uma": "Daiwa Scarlet",
+    "support-card": "[The Ghost Finds Halloween Magic] Mihono Bourbon",
+    "skill": "Determined Descent",
+    "uma_id": 1009,
+    "support_card_id": 30066,
+    "skill_id": 201341
+  },
+  {
+    "date": "2026-07-15",
+    "uma": "Sakura Chiyono O",
+    "support-card": "[Tracen Academy] Gold City",
+    "skill": "Ambition to Surpass the Sakura",
+    "uma_id": 1069,
+    "support_card_id": 10017,
+    "skill_id": 100691
+  },
+  {
+    "date": "2026-07-16",
+    "uma": "Victoire Pisa",
+    "support-card": "[Split the Sky, White Lightning!] Tamamo Cross",
+    "skill": "Straightaway Adept",
+    "uma_id": 1143,
+    "support_card_id": 30009,
+    "skill_id": 200362
+  },
+  {
+    "date": "2026-07-17",
+    "uma": "Kawakami Princess",
+    "support-card": "[Tracen Academy] Seiun Sky",
+    "skill": "Long Shot ◎",
+    "uma_id": 1039,
+    "support_card_id": 10014,
+    "skill_id": 200301
+  },
+  {
+    "date": "2026-07-18",
+    "uma": "Special Week",
+    "support-card": "[Tracen Academy] King Halo",
+    "skill": "Yodo Invicta",
+    "uma_id": 1001,
+    "support_card_id": 10048,
+    "skill_id": 200064
+  },
+  {
+    "date": "2026-07-19",
+    "uma": "Shinko Windy",
+    "support-card": "[Tracen Academy] Fine Motion",
+    "skill": "Cloudy Days ○",
+    "uma_id": 1043,
+    "support_card_id": 10028,
+    "skill_id": 200222
+  },
+  {
+    "date": "2026-07-20",
+    "uma": "Buena Vista",
+    "support-card": "[Happiness Just around the Bend] Rice Shower",
+    "skill": "Subdued Front Runners",
+    "uma_id": 1114,
+    "support_card_id": 30034,
+    "skill_id": 200831
+  },
+  {
+    "date": "2026-07-21",
+    "uma": "Zenno Rob Roy",
+    "support-card": "[Turf as Nails] Tosen Jordan",
+    "skill": "I Can Win Sometimes, Right?",
+    "uma_id": 1047,
+    "support_card_id": 20035,
+    "skill_id": 10601
+  },
+  {
+    "date": "2026-07-22",
+    "uma": "Mejiro McQueen",
+    "support-card": "[Trial Initiation] Biwa Hayahide",
+    "skill": "Forward, March!",
+    "uma_id": 1013,
+    "support_card_id": 20006,
+    "skill_id": 201682
+  },
+  {
+    "date": "2026-07-23",
+    "uma": "Neo Universe",
+    "support-card": "[Tracen Academy] Mr. C.B.",
+    "skill": "Late Surger Savvy ◎",
+    "uma_id": 1105,
+    "support_card_id": 10078,
+    "skill_id": 201541
+  },
+  {
+    "date": "2026-07-24",
+    "uma": "Furioso",
+    "support-card": "[It's Just Water] Nice Nature",
+    "skill": "Flustered Front Runners",
+    "uma_id": 1079,
+    "support_card_id": 20019,
+    "skill_id": 200841
+  },
+  {
+    "date": "2026-07-25",
+    "uma": "Nice Nature",
+    "support-card": "[Double Carrot Punch!] Biko Pegasus",
+    "skill": "Presents from X",
+    "uma_id": 1060,
+    "support_card_id": 30020,
+    "skill_id": 110231
+  },
+  {
+    "date": "2026-07-26",
+    "uma": "Biko Pegasus",
+    "support-card": "[Tracen Academy] Fuji Kiseki",
+    "skill": "Oi Racecourse ◎",
+    "uma_id": 1054,
+    "support_card_id": 10049,
+    "skill_id": 200951
+  },
+  {
+    "date": "2026-07-27",
+    "uma": "Haru Urara",
+    "support-card": "[Hot Hearts and Cool Drinks] Mejiro Ryan",
+    "skill": "Lovely Spring Breeze",
+    "uma_id": 1052,
+    "support_card_id": 20040,
+    "skill_id": 100741
+  },
+  {
+    "date": "2026-07-28",
+    "uma": "Nishino Flower",
+    "support-card": "[Messing Around] Nice Nature",
+    "skill": "Mile Maven",
+    "uma_id": 1051,
+    "support_card_id": 20026,
+    "skill_id": 200681
+  },
+  {
+    "date": "2026-07-29",
+    "uma": "Marvelous Sunday",
+    "support-card": "[Laughing through the Mud] Inari One",
+    "skill": "Inner Post Averseness",
+    "uma_id": 1055,
+    "support_card_id": 20032,
+    "skill_id": 200253
+  },
+  {
+    "date": "2026-07-30",
+    "uma": "Gold Ship",
+    "support-card": "[Beware! Halloween Night!] Tamamo Cross",
+    "skill": "Fighting Spirit",
+    "uma_id": 1007,
+    "support_card_id": 30064,
+    "skill_id": 202092
+  },
+  {
+    "date": "2026-07-31",
+    "uma": "Mejiro Bright",
+    "support-card": "[Winning Pitch] Mejiro Ryan",
+    "skill": "Spring Runner ◎",
+    "uma_id": 1074,
+    "support_card_id": 30048,
+    "skill_id": 200171
+  },
+  {
+    "date": "2026-08-01",
+    "uma": "Sakura Laurel",
+    "support-card": "[Never Skip Warm-Ups] Ikuno Dictus",
+    "skill": "Corner Recovery ×",
+    "uma_id": 1076,
+    "support_card_id": 20025,
+    "skill_id": 200353
+  },
+  {
+    "date": "2026-08-02",
+    "uma": "Sakura Bakushin O",
+    "support-card": "[Peachy Silhouette] Narita Top Road",
+    "skill": "Feature Act",
+    "uma_id": 1041,
+    "support_card_id": 30086,
+    "skill_id": 202012
+  },
+  {
+    "date": "2026-08-03",
+    "uma": "Hishi Akebono",
+    "support-card": "[Lifting Your Spirits] Nishino Flower",
+    "skill": "Inner Post Proficiency ○",
+    "uma_id": 1028,
+    "support_card_id": 20027,
+    "skill_id": 200252
+  },
+  {
+    "date": "2026-08-04",
+    "uma": "Royce and Royce",
+    "support-card": "[7 More Centimeters] Air Shakur",
+    "skill": "Stamina Eater",
+    "uma_id": 1103,
+    "support_card_id": 30013,
+    "skill_id": 201222
+  },
+  {
+    "date": "2026-08-05",
+    "uma": "Agnes Digital",
+    "support-card": "[///WARNING GATE///] Shinko Windy",
+    "skill": "Countermeasure",
+    "uma_id": 1019,
+    "support_card_id": 20031,
+    "skill_id": 200992
+  },
+  {
+    "date": "2026-08-06",
+    "uma": "Inari One",
+    "support-card": "[Tracen Academy] Shinko Windy",
+    "skill": "Go☆Go☆Goal!",
+    "uma_id": 1034,
+    "support_card_id": 10066,
+    "skill_id": 110601
+  },
+  {
+    "date": "2026-08-07",
+    "uma": "Bamboo Memory",
+    "support-card": "[Little Cupcakes, Big Emotions] Nishino Flower",
+    "skill": "Paddock Fright",
+    "uma_id": 1053,
+    "support_card_id": 30082,
+    "skill_id": 200321
+  },
+  {
+    "date": "2026-08-08",
+    "uma": "Narita Brian",
+    "support-card": "[Lamplit Training of a Witch-to-Be] Sweep Tosho",
+    "skill": "Beeline Burst",
+    "uma_id": 1016,
+    "support_card_id": 20023,
+    "skill_id": 200361
+  },
+  {
+    "date": "2026-08-09",
+    "uma": "Manhattan Cafe",
+    "support-card": "[Champion's Passion] El Condor Pasa",
+    "skill": "Go, Go, Mun!",
+    "uma_id": 1025,
+    "support_card_id": 30007,
+    "skill_id": 100621
+  },
+  {
+    "date": "2026-08-10",
+    "uma": "Eishin Flash",
+    "support-card": "[Even the Littlest Bud] Nishino Flower",
+    "skill": "Petrifying Gaze",
+    "uma_id": 1037,
+    "support_card_id": 30018,
+    "skill_id": 201511
+  },
+  {
+    "date": "2026-08-11",
+    "uma": "Fine Motion",
+    "support-card": "[Tracen Academy] Marvelous Sunday",
+    "skill": "Behold Thine Emperor's Divine Might",
+    "uma_id": 1022,
+    "support_card_id": 10043,
+    "skill_id": 100171
+  },
+  {
+    "date": "2026-08-12",
+    "uma": "Fusaichi Pandora",
+    "support-card": "[My Solo Drawn to Raindrop Drums] Manhattan Cafe",
+    "skill": "Calm in a Crowd",
+    "uma_id": 1113,
+    "support_card_id": 20008,
+    "skill_id": 200482
+  },
+  {
+    "date": "2026-08-13",
+    "uma": "Tap Dance City",
+    "support-card": "[Tracen Academy] Sakura Bakushin O",
+    "skill": "Blue Rose Closer",
+    "uma_id": 1107,
+    "support_card_id": 10018,
+    "skill_id": 100301
+  },
+  {
+    "date": "2026-08-14",
+    "uma": "Meisho Doto",
+    "support-card": "[Party Formation] Mayano Top Gun",
+    "skill": "Blast Forward",
+    "uma_id": 1058,
+    "support_card_id": 30072,
+    "skill_id": 201173
+  },
+  {
+    "date": "2026-08-15",
+    "uma": "Oguri Cap",
+    "support-card": "[My Way] Tosen Jordan",
+    "skill": "Outer Post Averseness",
+    "uma_id": 1006,
+    "support_card_id": 30084,
+    "skill_id": 200263
+  },
+  {
+    "date": "2026-08-16",
+    "uma": "Daiichi Ruby",
+    "support-card": "[Make These Feelings Reach You!] Bamboo Memory",
+    "skill": "Empress's Pride",
+    "uma_id": 1085,
+    "support_card_id": 30094,
+    "skill_id": 10181
+  },
+  {
+    "date": "2026-08-17",
+    "uma": "Vivlos",
+    "support-card": "[The Brightest Star Shines On] Sirius Symboli",
+    "skill": "Late Surger Straightaways ◎",
+    "uma_id": 1091,
+    "support_card_id": 20038,
+    "skill_id": 201381
+  },
+  {
+    "date": "2026-08-18",
+    "uma": "Win Variation",
+    "support-card": "[Tracen Academy] Sweep Tosho",
+    "skill": "Light as a Feather",
+    "uma_id": 1117,
+    "support_card_id": 10050,
+    "skill_id": 202042
+  },
+  {
+    "date": "2026-08-19",
+    "uma": "Twin Turbo",
+    "support-card": "[My Umadol Way ☆] Smart Falcon",
+    "skill": "End Closer Straightaways ○",
+    "uma_id": 1066,
+    "support_card_id": 30017,
+    "skill_id": 201452
+  },
+  {
+    "date": "2026-08-20",
+    "uma": "Wonder Acute",
+    "support-card": "[Tracen Academy] Mejiro Bright",
+    "skill": "Oi Racecourse ×",
+    "uma_id": 1100,
+    "support_card_id": 10076,
+    "skill_id": 200953
+  },
+  {
+    "date": "2026-08-21",
+    "uma": "Super Creek",
+    "support-card": "[Aim for the Brightest] Admire Vega",
+    "skill": "Hesitant Front Runners",
+    "uma_id": 1045,
+    "support_card_id": 20041,
+    "skill_id": 200851
+  },
+  {
+    "date": "2026-08-22",
+    "uma": "Bubble Gum Fellow",
+    "support-card": "[Tracen Academy] Sirius Symboli",
+    "skill": "Iron Will",
+    "uma_id": 1124,
+    "support_card_id": 10071,
+    "skill_id": 200441
+  },
+  {
+    "date": "2026-08-23",
+    "uma": "Nakayama Festa",
+    "support-card": "[Tracen Academy] Ines Fujin",
+    "skill": "Winter Runner ◎",
+    "uma_id": 1049,
+    "support_card_id": 10035,
+    "skill_id": 200201
+  },
+  {
+    "date": "2026-08-24",
+    "uma": "Hokko Tarumae",
+    "support-card": "[Tracen Academy] Hishi Akebono",
+    "skill": "Be Still",
+    "uma_id": 1099,
+    "support_card_id": 10064,
+    "skill_id": 201692
+  },
+  {
+    "date": "2026-08-25",
+    "uma": "Gran Alegria",
+    "support-card": "[Tracen Academy] Vodka",
+    "skill": "Wet Conditions ×",
+    "uma_id": 1131,
+    "support_card_id": 10007,
+    "skill_id": 200163
+  },
+  {
+    "date": "2026-08-26",
+    "uma": "Grass Wonder",
+    "support-card": "[The Setting Sun and Rising Stars] Special Week",
+    "skill": "Spring Runner ×",
+    "uma_id": 1011,
+    "support_card_id": 30025,
+    "skill_id": 200173
+  },
+  {
+    "date": "2026-08-27",
+    "uma": "El Condor Pasa",
+    "support-card": "[My Heart Will Go On] Mejiro Ardan",
+    "skill": "Adrenaline Rush",
+    "uma_id": 1014,
+    "support_card_id": 20034,
+    "skill_id": 200761
+  },
+  {
+    "date": "2026-08-28",
+    "uma": "Mejiro Ardan",
+    "support-card": "[The Whistling Arrow's Taunt] Narita Brian",
+    "skill": "Murmur",
+    "uma_id": 1071,
+    "support_card_id": 30069,
+    "skill_id": 201162
+  },
+  {
+    "date": "2026-08-29",
+    "uma": "Air Groove",
+    "support-card": "[Tracen Academy] Smart Falcon",
+    "skill": "Ready, Go!",
+    "uma_id": 1018,
+    "support_card_id": 10039,
+    "skill_id": 10621
+  },
+  {
+    "date": "2026-08-30",
+    "uma": "Matikane​fukukitaru",
+    "support-card": "[Tracen Academy] Symboli Rudolf",
+    "skill": "Glittering Star",
+    "uma_id": 1056,
+    "support_card_id": 10013,
+    "skill_id": 210062
+  },
+  {
+    "date": "2026-08-31",
+    "uma": "Cesario",
+    "support-card": "[Super! Sonic! Flower Power!] Sakura Bakushin O",
+    "skill": "Just a Little Farther!",
+    "uma_id": 1110,
+    "support_card_id": 30083,
+    "skill_id": 100601
+  },
+  {
+    "date": "2026-09-01",
+    "uma": "Satono Diamond",
+    "support-card": "[Tracen Academy] Kitasan Black",
+    "skill": "Medium Straightaways ○",
+    "uma_id": 1067,
+    "support_card_id": 10055,
+    "skill_id": 201102
+  },
+  {
+    "date": "2026-09-02",
+    "uma": "Chrono Genesis",
+    "support-card": "[Well, Look Who's Home] Fuji Kiseki",
+    "skill": "Stamina to Spare",
+    "uma_id": 1133,
+    "support_card_id": 20001,
+    "skill_id": 200562
+  },
+  {
+    "date": "2026-09-03",
+    "uma": "Winning Ticket",
+    "support-card": "[Tracen Academy] Tokai Teio",
+    "skill": "Prepared to Pass",
+    "uma_id": 1035,
+    "support_card_id": 10003,
+    "skill_id": 200582
+  },
+  {
+    "date": "2026-09-04",
+    "uma": "Vodka",
+    "support-card": "[Leaping into the Unknown] Meisho Doto",
+    "skill": "Firm Conditions ○",
+    "uma_id": 1008,
+    "support_card_id": 30079,
+    "skill_id": 200152
+  },
+  {
+    "date": "2026-09-05",
+    "uma": "Copano Rickey",
+    "support-card": "[That Time I Became the Strongest] Gold Ship",
+    "skill": "Firm Conditions ◎",
+    "uma_id": 1098,
+    "support_card_id": 30057,
+    "skill_id": 200151
+  },
+  {
+    "date": "2026-09-06",
+    "uma": "T.M. Opera O",
+    "support-card": "[Tracen Academy] Bamboo Memory",
+    "skill": "Every Rose Has Its Fangs",
+    "uma_id": 1015,
+    "support_card_id": 10065,
+    "skill_id": 110301
+  },
+  {
+    "date": "2026-09-07",
+    "uma": "Mejiro Palmer",
+    "support-card": "[Tracen Academy] Mayano Top Gun",
+    "skill": "Extra Tank",
+    "uma_id": 1064,
+    "support_card_id": 10030,
+    "skill_id": 200762
+  },
+  {
+    "date": "2026-09-08",
+    "uma": "Tokai Teio",
+    "support-card": "[Tracen Academy] Silence Suzuka",
+    "skill": "Taking the Lead",
+    "uma_id": 1003,
+    "support_card_id": 10002,
+    "skill_id": 200531
+  },
+  {
+    "date": "2026-09-09",
+    "uma": "Narita Top Road",
+    "support-card": "[Eat Fast! Yum Fast!] Sakura Bakushin O",
+    "skill": "Top Runner",
+    "uma_id": 1077,
+    "support_card_id": 30015,
+    "skill_id": 201271
+  },
+  {
+    "date": "2026-09-10",
+    "uma": "Daiwa Scarlet",
+    "support-card": "[Fate's Forecast] Matikanefukukitaru",
+    "skill": "Ignited Spirit PWR",
+    "uma_id": 1009,
+    "support_card_id": 20016,
+    "skill_id": 210032
+  },
+  {
+    "date": "2026-09-11",
+    "uma": "Royce and Royce",
+    "support-card": "[Just Keep Going] Matikanetannhauser",
+    "skill": "Ramp Revulsion",
+    "uma_id": 1103,
+    "support_card_id": 30030,
+    "skill_id": 200391
+  },
+  {
+    "date": "2026-09-12",
+    "uma": "Manhattan Cafe",
+    "support-card": "[Dreams <I>Do</I> Come True!] Winning Ticket",
+    "skill": "Pace Chaser Straightaways ◎",
+    "uma_id": 1025,
+    "support_card_id": 30033,
+    "skill_id": 201311
+  },
+  {
+    "date": "2026-09-13",
+    "uma": "Dantsu Flame",
+    "support-card": "[City Girl 101] Yukino Bijin",
+    "skill": "I See Victory in My Future!",
+    "uma_id": 1092,
+    "support_card_id": 20011,
+    "skill_id": 100561
+  },
+  {
+    "date": "2026-09-14",
+    "uma": "Taiki Shuttle",
+    "support-card": "[Tracen Academy] Seeking the Pearl",
+    "skill": "Guten Appetit ♪",
+    "uma_id": 1010,
+    "support_card_id": 10061,
+    "skill_id": 110371
+  },
+  {
+    "date": "2026-09-15",
+    "uma": "Air Messiah",
+    "support-card": "[Tracen Academy] Nakayama Festa",
+    "skill": "Inside Scoop",
+    "uma_id": 1111,
+    "support_card_id": 10067,
+    "skill_id": 200752
+  },
+  {
+    "date": "2026-09-16",
+    "uma": "Air Groove",
+    "support-card": "[Who Wants the First Bite?] Hishi Akebono",
+    "skill": "Strategist",
+    "uma_id": 1018,
+    "support_card_id": 30040,
+    "skill_id": 201502
+  },
+  {
+    "date": "2026-09-17",
+    "uma": "Nice Nature",
+    "support-card": "[Dancing Light into the Night] Yukino Bijin",
+    "skill": "Outer Swell",
+    "uma_id": 1060,
+    "support_card_id": 30070,
+    "skill_id": 200612
+  },
+  {
+    "date": "2026-09-18",
+    "uma": "Kawakami Princess",
+    "support-card": "[A MORE MARVELOUS WORLD! ☆] Marvelous Sunday",
+    "skill": "Nemesis",
+    "uma_id": 1039,
+    "support_card_id": 30089,
+    "skill_id": 100501
+  },
+  {
+    "date": "2026-09-19",
+    "uma": "Zenno Rob Roy",
+    "support-card": "[The Perfect Book for You] Zenno Rob Roy",
+    "skill": "Free-Spirited",
+    "uma_id": 1047,
+    "support_card_id": 20028,
+    "skill_id": 202072
+  },
+  {
+    "date": "2026-09-20",
+    "uma": "Maruzensky",
+    "support-card": "[Tracen Academy] Tazuna Hayakawa",
+    "skill": "Rushing Gale!",
+    "uma_id": 1004,
+    "support_card_id": 10021,
+    "skill_id": 200371
+  },
+  {
+    "date": "2026-09-21",
+    "uma": "Seiun Sky",
+    "support-card": "[Tracen Academy] Grass Wonder",
+    "skill": "After-School Stroll",
+    "uma_id": 1020,
+    "support_card_id": 10009,
+    "skill_id": 201482
+  },
+  {
+    "date": "2026-09-22",
+    "uma": "Mayano Top Gun",
+    "support-card": "[Head-on Fight!] Bamboo Memory",
+    "skill": "No Stopping Me!",
+    "uma_id": 1024,
+    "support_card_id": 30042,
+    "skill_id": 200491
+  },
+  {
+    "date": "2026-09-23",
+    "uma": "Almond Eye",
+    "support-card": "[Tracen Academy] Mejiro McQueen",
+    "skill": "Smoke Screen",
+    "uma_id": 1129,
+    "support_card_id": 10010,
+    "skill_id": 201232
+  },
+  {
+    "date": "2026-09-24",
+    "uma": "Fuji Kiseki",
+    "support-card": "[Tracen Academy] Trainer Kiryuin",
+    "skill": "A Small Breather",
+    "uma_id": 1005,
+    "support_card_id": 10022,
+    "skill_id": 201422
+  },
+  {
+    "date": "2026-09-25",
+    "uma": "Win Variation",
+    "support-card": "[Mag!c Number] Air Shakur",
+    "skill": "End Closer Savvy ◎",
+    "uma_id": 1117,
+    "support_card_id": 30092,
+    "skill_id": 201551
+  },
+  {
+    "date": "2026-09-26",
+    "uma": "Agnes Digital",
+    "support-card": "[The World's My Oyster] Seeking the Pearl",
+    "skill": "Front Runner Savvy ○",
+    "uma_id": 1019,
+    "support_card_id": 20029,
+    "skill_id": 201522
+  },
+  {
+    "date": "2026-09-27",
+    "uma": "Espoir City",
+    "support-card": "[Tracen Academy] Matikanetannhauser",
+    "skill": "Race Planner",
+    "uma_id": 1081,
+    "support_card_id": 10057,
+    "skill_id": 200571
+  },
+  {
+    "date": "2026-09-28",
+    "uma": "Sounds of Earth",
+    "support-card": "[Fairest Fleur] Grass Wonder",
+    "skill": "1st Place Kiss☆",
+    "uma_id": 1102,
+    "support_card_id": 30006,
+    "skill_id": 10241
+  },
+  {
+    "date": "2026-09-29",
+    "uma": "Hishi Miracle",
+    "support-card": "[Number 1 Outfit] Daiwa Scarlet",
+    "skill": "Escape Artist",
+    "uma_id": 1106,
+    "support_card_id": 30093,
+    "skill_id": 200541
+  },
+  {
+    "date": "2026-09-30",
+    "uma": "Cheval Grand",
+    "support-card": "[Tracen Academy] Super Creek",
+    "skill": "Watchful Eye",
+    "uma_id": 1089,
+    "support_card_id": 10019,
+    "skill_id": 200692
+  },
+  {
+    "date": "2026-10-01",
+    "uma": "Fine Motion",
+    "support-card": "[Tracen Academy] Zenno Rob Roy",
+    "skill": "Burning Spirit PWR",
+    "uma_id": 1022,
+    "support_card_id": 10059,
+    "skill_id": 210031
+  },
+  {
+    "date": "2026-10-02",
+    "uma": "Dream Journey",
+    "support-card": "[Reckless Witch Training] Sweep Tosho",
+    "skill": "G1 Averseness",
+    "uma_id": 1119,
+    "support_card_id": 20046,
+    "skill_id": 200311
+  },
+  {
+    "date": "2026-10-03",
+    "uma": "Admire Vega",
+    "support-card": "[Digital's Recharge Station] Agnes Digital",
+    "skill": "Frenzied Pace Chasers",
+    "uma_id": 1033,
+    "support_card_id": 20005,
+    "skill_id": 200801
+  },
+  {
+    "date": "2026-10-04",
+    "uma": "Super Creek",
+    "support-card": "[Tracen Academy] Gold Ship",
+    "skill": "Prudent Positioning",
+    "uma_id": 1045,
+    "support_card_id": 10006,
+    "skill_id": 200452
+  },
+  {
+    "date": "2026-10-05",
+    "uma": "Tokai Teio",
+    "support-card": "[Daring to Dream] Nice Nature",
+    "skill": "Uma Stan",
+    "uma_id": 1003,
+    "support_card_id": 30054,
+    "skill_id": 201591
+  },
+  {
+    "date": "2026-10-06",
+    "uma": "Curren Chan",
+    "support-card": "[My Solo Spun in Spiraling Runs] Manhattan Cafe",
+    "skill": "Niigata Racecourse ◎",
+    "uma_id": 1038,
+    "support_card_id": 30075,
+    "skill_id": 200111
+  },
+  {
+    "date": "2026-10-07",
+    "uma": "Victoire Pisa",
+    "support-card": "[Tracen Academy] Tamamo Cross",
+    "skill": "Victory Cheer!",
+    "uma_id": 1143,
+    "support_card_id": 10027,
+    "skill_id": 100681
+  },
+  {
+    "date": "2026-10-08",
+    "uma": "Verxina",
+    "support-card": "[Tracen Academy] Admire Vega",
+    "skill": "#LookatCurren",
+    "uma_id": 1090,
+    "support_card_id": 10075,
+    "skill_id": 100381
+  },
+  {
+    "date": "2026-10-09",
+    "uma": "Twin Turbo",
+    "support-card": "[Almost... an Umadol?! ♡] Smart Falcon",
+    "skill": "Focus",
+    "uma_id": 1066,
+    "support_card_id": 20045,
+    "skill_id": 200432
+  },
+  {
+    "date": "2026-10-10",
+    "uma": "Marvelous Sunday",
+    "support-card": "[Fiery Discipline] Yaeno Muteki",
+    "skill": "Triple 7s",
+    "uma_id": 1055,
+    "support_card_id": 30032,
+    "skill_id": 201571
+  },
+  {
+    "date": "2026-10-11",
+    "uma": "Mejiro Ryan",
+    "support-card": "[Tracen Academy] Daitaku Helios",
+    "skill": "Non-Standard Distance ×",
+    "uma_id": 1027,
+    "support_card_id": 10052,
+    "skill_id": 200143
+  },
+  {
+    "date": "2026-10-12",
+    "uma": "Matikane​fukukitaru",
+    "support-card": "[Tracen Academy] Mejiro Palmer",
+    "skill": "Dauntless",
+    "uma_id": 1056,
+    "support_card_id": 10054,
+    "skill_id": 202121
+  },
+  {
+    "date": "2026-10-13",
+    "uma": "Fusaichi Pandora",
+    "support-card": "[Tracen Academy] Air Groove",
+    "skill": "Target in Sight ○",
+    "uma_id": 1113,
+    "support_card_id": 10025,
+    "skill_id": 200292
+  },
+  {
+    "date": "2026-10-14",
+    "uma": "North Flight",
+    "support-card": "[Tracen Academy] Manhattan Cafe",
+    "skill": "In Body and Mind",
+    "uma_id": 1082,
+    "support_card_id": 10031,
+    "skill_id": 200511
+  },
+  {
+    "date": "2026-10-15",
+    "uma": "Nishino Flower",
+    "support-card": "[Poolside High Tides] Narita Taishin",
+    "skill": "Battle Formation",
+    "uma_id": 1051,
+    "support_card_id": 20014,
+    "skill_id": 201091
+  },
+  {
+    "date": "2026-10-16",
+    "uma": "Daitaku Helios",
+    "support-card": "[Showered in Joy] Rice Shower",
+    "skill": "Crusader",
+    "uma_id": 1065,
+    "support_card_id": 30023,
+    "skill_id": 201501
+  },
+  {
+    "date": "2026-10-17",
+    "uma": "Transcend",
+    "support-card": "[Lucky Star in the Sky] Admire Vega",
+    "skill": "Pace Chaser Savvy ◎",
+    "uma_id": 1080,
+    "support_card_id": 30077,
+    "skill_id": 201531
+  },
+  {
+    "date": "2026-10-18",
+    "uma": "Daiichi Ruby",
+    "support-card": "[First-Rate Plan] King Halo",
+    "skill": "Flashy☆Landing",
+    "uma_id": 1085,
+    "support_card_id": 20020,
+    "skill_id": 100241
+  },
+  {
+    "date": "2026-10-19",
+    "uma": "Tap Dance City",
+    "support-card": "[Urara's Day Off!] Haru Urara",
+    "skill": "Sky-High Teio Step",
+    "uma_id": 1107,
+    "support_card_id": 30019,
+    "skill_id": 100031
+  },
+  {
+    "date": "2026-10-20",
+    "uma": "Sakura Chiyono O",
+    "support-card": "[Tracen Academy] Curren Chan",
+    "skill": "Luck Be with Me!",
+    "uma_id": 1069,
+    "support_card_id": 10073,
+    "skill_id": 10561
+  },
+  {
+    "date": "2026-10-21",
+    "uma": "Chrono Genesis",
+    "support-card": "[You Earned It!] Ines Fujin",
+    "skill": "Fearless",
+    "uma_id": 1133,
+    "support_card_id": 20030,
+    "skill_id": 202122
+  },
+  {
+    "date": "2026-10-22",
+    "uma": "Loves Only You",
+    "support-card": "[Tracen Academy] Nice Nature",
+    "skill": "Eternal Encompassing Shine",
+    "uma_id": 1132,
+    "support_card_id": 10047,
+    "skill_id": 100671
+  },
+  {
+    "date": "2026-10-23",
+    "uma": "Sweep Tosho",
+    "support-card": "[Let's Get This Party Lit!] Daitaku Helios",
+    "skill": "Full of Vigor",
+    "uma_id": 1044,
+    "support_card_id": 20024,
+    "skill_id": 202111
+  },
+  {
+    "date": "2026-10-24",
+    "uma": "Narita Taishin",
+    "support-card": "[Tracen Reception] Tazuna Hayakawa",
+    "skill": "Medium Corners ◎",
+    "uma_id": 1050,
+    "support_card_id": 30021,
+    "skill_id": 201111
+  },
+  {
+    "date": "2026-10-25",
+    "uma": "Gold City",
+    "support-card": "[Dazzling Day in the Snow] Marvelous Sunday",
+    "skill": "Speed Eater",
+    "uma_id": 1040,
+    "support_card_id": 30074,
+    "skill_id": 201082
+  },
+  {
+    "date": "2026-10-26",
+    "uma": "Mejiro Bright",
+    "support-card": "[Tracen Academy] Maruzensky",
+    "skill": "Ignited Spirit SPD",
+    "uma_id": 1074,
+    "support_card_id": 10004,
+    "skill_id": 210012
+  },
+  {
+    "date": "2026-10-27",
+    "uma": "Copano Rickey",
+    "support-card": "[Tracen Academy] Matikanefukukitaru",
+    "skill": "Overwhelming Pressure",
+    "uma_id": 1098,
+    "support_card_id": 10044,
+    "skill_id": 201211
+  },
+  {
+    "date": "2026-10-28",
+    "uma": "Durandal",
+    "support-card": "[Watch My Star Fly!] Ines Fujin",
+    "skill": "Clairvoyance",
+    "uma_id": 1121,
+    "support_card_id": 30011,
+    "skill_id": 201121
+  },
+  {
+    "date": "2026-10-29",
+    "uma": "Mejiro Dober",
+    "support-card": "[Cheer that Changed the World] Seeking the Pearl",
+    "skill": "The Duty of Dignity Calls",
+    "uma_id": 1059,
+    "support_card_id": 30095,
+    "skill_id": 100131
+  },
+  {
+    "date": "2026-10-30",
+    "uma": "Tosen Jordan",
+    "support-card": "[Go Go☆Princess!] Kawakami Princess",
+    "skill": "Sunny Days ○",
+    "uma_id": 1048,
+    "support_card_id": 30096,
+    "skill_id": 200212
+  },
+  {
+    "date": "2026-10-31",
+    "uma": "Hishi Amazon",
+    "support-card": "[Step! Smile! Wink!] Tokai Teio",
+    "skill": "Barcarole of Blessings",
+    "uma_id": 1012,
+    "support_card_id": 20047,
+    "skill_id": 110151
+  },
+  {
+    "date": "2026-11-01",
+    "uma": "Rice Shower",
+    "support-card": "[Tracen Academy] Hishi Amazon",
+    "skill": "Ravissant",
+    "uma_id": 1030,
+    "support_card_id": 10024,
+    "skill_id": 110051
+  },
+  {
+    "date": "2026-11-02",
+    "uma": "Tamamo Cross",
+    "support-card": "[Dear Mr. C.B.] Mr. C.B.",
+    "skill": "With All My Soul",
+    "uma_id": 1021,
+    "support_card_id": 30097,
+    "skill_id": 202132
+  },
+  {
+    "date": "2026-11-03",
+    "uma": "Narita Brian",
+    "support-card": "[Tracen Academy] Biwa Hayahide",
+    "skill": "Early Start",
+    "uma_id": 1016,
+    "support_card_id": 10029,
+    "skill_id": 202022
+  },
+  {
+    "date": "2026-11-04",
+    "uma": "Tanino Gimlet",
+    "support-card": "[Tracen Academy] Inari One",
+    "skill": "Competitive Spirit ◎",
+    "uma_id": 1084,
+    "support_card_id": 10068,
+    "skill_id": 200281
+  },
+  {
+    "date": "2026-11-05",
+    "uma": "K.S. Miracle",
+    "support-card": "[Tracen Academy] Sakura Chiyono O",
+    "skill": "The Bigger Picture",
+    "uma_id": 1093,
+    "support_card_id": 10062,
+    "skill_id": 201431
+  },
+  {
+    "date": "2026-11-06",
+    "uma": "Matikanetannhauser",
+    "support-card": "[Tracen Academy] Narita Top Road",
+    "skill": "Fairy Tale",
+    "uma_id": 1062,
+    "support_card_id": 10077,
+    "skill_id": 100221
+  },
+  {
+    "date": "2026-11-07",
+    "uma": "Inari One",
+    "support-card": "[Your Team Ace] Mejiro McQueen",
+    "skill": "Changing Gears",
+    "uma_id": 1034,
+    "support_card_id": 30022,
+    "skill_id": 201051
+  },
+  {
+    "date": "2026-11-08",
+    "uma": "Kiseki",
+    "support-card": "[It's All Mine!] Sweep Tosho",
+    "skill": "Chasing After You",
+    "uma_id": 1137,
+    "support_card_id": 30045,
+    "skill_id": 100251
+  },
+  {
+    "date": "2026-11-09",
+    "uma": "Haru Urara",
+    "support-card": "[Magical Heroine] Zenno Rob Roy",
+    "skill": "Spring Spectacle",
+    "uma_id": 1052,
+    "support_card_id": 30065,
+    "skill_id": 200174
+  },
+  {
+    "date": "2026-11-10",
+    "uma": "Biwa Hayahide",
+    "support-card": "[Warm Heart, Soft Steps] Ikuno Dictus",
+    "skill": "Introduction to Physiology",
+    "uma_id": 1023,
+    "support_card_id": 30063,
+    "skill_id": 10321
+  },
+  {
+    "date": "2026-11-11",
+    "uma": "Yukino Bijin",
+    "support-card": "[5:00 a.m.—Right on Schedule] Eishin Flash",
+    "skill": "Highlander",
+    "uma_id": 1029,
+    "support_card_id": 20013,
+    "skill_id": 201581
+  },
+  {
+    "date": "2026-11-12",
+    "uma": "Lucky Lilac",
+    "support-card": "[Get Lots of Hugs for Me] Oguri Cap",
+    "skill": "Feel the Burn!",
+    "uma_id": 1130,
+    "support_card_id": 30024,
+    "skill_id": 10271
+  },
+  {
+    "date": "2026-11-13",
+    "uma": "Shinko Windy",
+    "support-card": "[Tracen Academy] El Condor Pasa",
+    "skill": "Sapporo Racecourse ◎",
+    "uma_id": 1043,
+    "support_card_id": 10011,
+    "skill_id": 200081
+  },
+  {
+    "date": "2026-11-14",
+    "uma": "Meisho Doto",
+    "support-card": "[Wave of Gratitude] Fine Motion",
+    "skill": "Leader's Pride",
+    "uma_id": 1058,
+    "support_card_id": 30010,
+    "skill_id": 201272
+  },
+  {
+    "date": "2026-11-15",
+    "uma": "Air Shakur",
+    "support-card": "[This Might Sting!] Sasami Anshinzawa",
+    "skill": "Mile Corners ○",
+    "uma_id": 1036,
+    "support_card_id": 30080,
+    "skill_id": 201042
+  },
+  {
+    "date": "2026-11-16",
+    "uma": "Symboli Rudolf",
+    "support-card": "[Cute + Cute = ?] Mayano Top Gun",
+    "skill": "Ramp Up",
+    "uma_id": 1017,
+    "support_card_id": 20007,
+    "skill_id": 200462
+  },
+  {
+    "date": "2026-11-17",
+    "uma": "Calstone Light O",
+    "support-card": "[Tracen Academy] Narita Brian",
+    "skill": "Right-Handed ○",
+    "uma_id": 1120,
+    "support_card_id": 10072,
+    "skill_id": 200012
+  },
+  {
+    "date": "2026-11-18",
+    "uma": "Eishin Flash",
+    "support-card": "[Nothing Escapes the Vice Prez] Air Groove",
+    "skill": "Kokura Racecourse ○",
+    "uma_id": 1037,
+    "support_card_id": 20004,
+    "skill_id": 200122
+  },
+  {
+    "date": "2026-11-19",
+    "uma": "Mihono Bourbon",
+    "support-card": "[Ignore the Stares] Mejiro Dober",
+    "skill": "Sturm und Drang",
+    "uma_id": 1026,
+    "support_card_id": 20018,
+    "skill_id": 200631
+  },
+  {
+    "date": "2026-11-20",
+    "uma": "Ines Fujin",
+    "support-card": "[Tracen Academy] Mejiro Ardan",
+    "skill": "Red Shift/LP1211-M",
+    "uma_id": 1031,
+    "support_card_id": 10069,
+    "skill_id": 100041
+  },
+  {
+    "date": "2026-11-21",
+    "uma": "Stay Gold",
+    "support-card": "[On and Off the Court] Mejiro Ryan",
+    "skill": "Front Runner Straightaways ◎",
+    "uma_id": 1135,
+    "support_card_id": 20010,
+    "skill_id": 201241
+  },
+  {
+    "date": "2026-11-22",
+    "uma": "Admire Groove",
+    "support-card": "[Tracen Academy] Daiwa Scarlet",
+    "skill": "♡ 3D Nail Art",
+    "uma_id": 1118,
+    "support_card_id": 10023,
+    "skill_id": 201801
+  },
+  {
+    "date": "2026-11-23",
+    "uma": "Winning Ticket",
+    "support-card": "[Tracen Academy] Tosen Jordan",
+    "skill": "Shake It Out",
+    "uma_id": 1035,
+    "support_card_id": 10070,
+    "skill_id": 201621
+  },
+  {
+    "date": "2026-11-24",
+    "uma": "Believe",
+    "support-card": "[Tracen Academy] Mejiro Ryan",
+    "skill": "Trending in the Charts!",
+    "uma_id": 1095,
+    "support_card_id": 10033,
+    "skill_id": 201671
+  },
+  {
+    "date": "2026-11-25",
+    "uma": "Tsurumaru Tsuyoshi",
+    "support-card": "[Tracen Academy] Nishino Flower",
+    "skill": "Sapporo Racecourse ×",
+    "uma_id": 1073,
+    "support_card_id": 10041,
+    "skill_id": 200083
+  },
+  {
+    "date": "2026-11-26",
+    "uma": "Satono Diamond",
+    "support-card": "[43, 8, 1] Nakayama Festa",
+    "skill": "U=ma2",
+    "uma_id": 1067,
+    "support_card_id": 30043,
+    "skill_id": 100321
+  },
+  {
+    "date": "2026-11-27",
+    "uma": "Sakura Laurel",
+    "support-card": "[Tracen Academy] Narita Taishin",
+    "skill": "Operation Cacao",
+    "uma_id": 1076,
+    "support_card_id": 10040,
+    "skill_id": 110261
+  },
+  {
+    "date": "2026-11-28",
+    "uma": "Wonder Acute",
+    "support-card": "[Tracen Academy] Ikuno Dictus",
+    "skill": "Nakayama Racecourse ○",
+    "uma_id": 1100,
+    "support_card_id": 10053,
+    "skill_id": 200042
+  },
+  {
+    "date": "2026-11-29",
+    "uma": "Duramente",
+    "support-card": "[Tracen Academy] Mihono Bourbon",
+    "skill": "Of Calm Mind",
+    "uma_id": 1108,
+    "support_card_id": 10032,
+    "skill_id": 202071
+  },
+  {
+    "date": "2026-11-30",
+    "uma": "Yamanin Zephyr",
+    "support-card": "[Tracen Academy] Agnes Digital",
+    "skill": "Left-Handed ○",
+    "uma_id": 1078,
+    "support_card_id": 10026,
+    "skill_id": 200022
+  },
+  {
+    "date": "2026-12-01",
+    "uma": "Vivlos",
+    "support-card": "[Tracen Academy] Twin Turbo",
+    "skill": "Gatekept",
+    "uma_id": 1091,
+    "support_card_id": 10051,
+    "skill_id": 200433
+  },
+  {
+    "date": "2026-12-02",
+    "uma": "Oguri Cap",
+    "support-card": "[Tracen Academy] T.M. Opera O",
+    "skill": "Indomitable",
+    "uma_id": 1006,
+    "support_card_id": 10012,
+    "skill_id": 200471
+  },
+  {
+    "date": "2026-12-03",
+    "uma": "Mejiro Ramonu",
+    "support-card": "[Tracen Academy] Special Week",
+    "skill": "YUMMY☆SPEED!",
+    "uma_id": 1086,
+    "support_card_id": 10001,
+    "skill_id": 100281
+  },
+  {
+    "date": "2026-12-04",
+    "uma": "Special Week",
+    "support-card": "[Breakaway Battleship] Gold Ship",
+    "skill": "Medium Straightaways ◎",
+    "uma_id": 1001,
+    "support_card_id": 30004,
+    "skill_id": 201101
+  },
+  {
+    "date": "2026-12-05",
+    "uma": "Orfevre",
+    "support-card": "[Tracen Academy] Rice Shower",
+    "skill": "You and Me! One-on-One!",
+    "uma_id": 1115,
+    "support_card_id": 10015,
+    "skill_id": 100121
+  },
+  {
+    "date": "2026-12-06",
+    "uma": "Nakayama Festa",
+    "support-card": "[Tracen Academy] Air Shakur",
+    "skill": "Blazing Pride",
+    "uma_id": 1049,
+    "support_card_id": 10037,
+    "skill_id": 100181
+  },
+  {
+    "date": "2026-12-07",
+    "uma": "No Reason",
+    "support-card": "[Tracen Academy] Biko Pegasus",
+    "skill": "V Is for Victory!",
+    "uma_id": 1096,
+    "support_card_id": 10042,
+    "skill_id": 10351
+  },
+  {
+    "date": "2026-12-08",
+    "uma": "Cesario",
+    "support-card": "[Go Ahead and Laugh] Mejiro Palmer",
+    "skill": "Sprint Straightaways ○",
+    "uma_id": 1110,
+    "support_card_id": 30027,
+    "skill_id": 200962
+  },
+  {
+    "date": "2026-12-09",
+    "uma": "Gentildonna",
+    "support-card": "[Reach the Top!] Hishi Amazon",
+    "skill": "Pace Chaser Savvy ○",
+    "uma_id": 1116,
+    "support_card_id": 20003,
+    "skill_id": 201532
+  },
+  {
+    "date": "2026-12-10",
+    "uma": "Hishi Akebono",
+    "support-card": "[Touching Sleeves Is Good Luck! ♪] Matikanefukukitaru",
+    "skill": "Unruffled",
+    "uma_id": 1028,
+    "support_card_id": 30078,
+    "skill_id": 200481
+  },
+  {
+    "date": "2026-12-11",
+    "uma": "King Halo",
+    "support-card": "[Dream Big!] Tokai Teio",
+    "skill": "Kokura Racecourse ×",
+    "uma_id": 1061,
+    "support_card_id": 30003,
+    "skill_id": 200123
+  },
+  {
+    "date": "2026-12-12",
+    "uma": "Yaeno Muteki",
+    "support-card": "[Two Pieces] Narita Brian",
+    "skill": "Genius x Bakushin = Victory",
+    "uma_id": 1072,
+    "support_card_id": 30044,
+    "skill_id": 100411
+  },
+  {
+    "date": "2026-12-13",
+    "uma": "Biko Pegasus",
+    "support-card": "[Turbo Booooost!] Twin Turbo",
+    "skill": "Daring Strike",
+    "uma_id": 1054,
+    "support_card_id": 30026,
+    "skill_id": 202021
+  },
+  {
+    "date": "2026-12-14",
+    "uma": "Rhein Kraft",
+    "support-card": "[Tracen Academy] Vodka",
+    "skill": "Chukyo Racecourse ×",
+    "uma_id": 1109,
+    "support_card_id": 10007,
+    "skill_id": 200073
+  },
+  {
+    "date": "2026-12-15",
+    "uma": "Mejiro Palmer",
+    "support-card": "[Tracen Academy] Fuji Kiseki",
+    "skill": "Thunderbolt Step",
+    "uma_id": 1064,
+    "support_card_id": 10049,
+    "skill_id": 201132
+  },
+  {
+    "date": "2026-12-16",
+    "uma": "Grass Wonder",
+    "support-card": "[An Annoying Supervisor] Vodka",
+    "skill": "Festive Miracle",
+    "uma_id": 1011,
+    "support_card_id": 20039,
+    "skill_id": 110061
+  },
+  {
+    "date": "2026-12-17",
+    "uma": "Hokko Tarumae",
+    "support-card": "[Beware! Halloween Night!] Tamamo Cross",
+    "skill": "Familiar Ground",
+    "uma_id": 1099,
+    "support_card_id": 30064,
+    "skill_id": 202002
+  },
+  {
+    "date": "2026-12-18",
+    "uma": "Satono Crown",
+    "support-card": "[Trial Initiation] Biwa Hayahide",
+    "skill": "Miraculous Step",
+    "uma_id": 1088,
+    "support_card_id": 20006,
+    "skill_id": 201141
+  },
+  {
+    "date": "2026-12-19",
+    "uma": "Sakura Bakushin O",
+    "support-card": "[Tracen Academy] Tokai Teio",
+    "skill": "Lone Wolf",
+    "uma_id": 1041,
+    "support_card_id": 10003,
+    "skill_id": 201641
+  },
+  {
+    "date": "2026-12-20",
+    "uma": "Fenomeno",
+    "support-card": "[Tracen Academy] Mejiro Dober",
+    "skill": "Flustered Pace Chasers",
+    "uma_id": 1127,
+    "support_card_id": 10046,
+    "skill_id": 200871
+  },
+  {
+    "date": "2026-12-21",
+    "uma": "Smart Falcon",
+    "support-card": "[Peachy Silhouette] Narita Top Road",
+    "skill": "Give Mummy a Hug ♡",
+    "uma_id": 1046,
+    "support_card_id": 30086,
+    "skill_id": 110451
+  },
+  {
+    "date": "2026-12-22",
+    "uma": "Seeking the Pearl",
+    "support-card": "[Tracen Academy] Agnes Tachyon",
+    "skill": "Flowery☆Maneuver",
+    "uma_id": 1042,
+    "support_card_id": 10036,
+    "skill_id": 110241
+  },
+  {
+    "date": "2026-12-23",
+    "uma": "Narita Top Road",
+    "support-card": "[Tracen Academy] Nice Nature",
+    "skill": "Fukushima Racecourse ×",
+    "uma_id": 1077,
+    "support_card_id": 10047,
+    "skill_id": 200103
+  },
+  {
+    "date": "2026-12-24",
+    "uma": "Sirius Symboli",
+    "support-card": "[43, 8, 1] Nakayama Festa",
+    "skill": "Shooting Star",
+    "uma_id": 1070,
+    "support_card_id": 30043,
+    "skill_id": 100011
+  },
+  {
+    "date": "2026-12-25",
+    "uma": "Gold Ship",
+    "support-card": "[Enchaînement] Symboli Rudolf",
+    "skill": "Serenity",
+    "uma_id": 1007,
+    "support_card_id": 30090,
+    "skill_id": 201491
+  },
+  {
+    "date": "2026-12-26",
+    "uma": "Symboli Kris S",
+    "support-card": "[A Marvelous ☆ Plan] Marvelous Sunday",
+    "skill": "Intimidate",
+    "uma_id": 1083,
+    "support_card_id": 20015,
+    "skill_id": 201012
+  },
+  {
+    "date": "2026-12-27",
+    "uma": "Buena Vista",
+    "support-card": "[Tracen Academy] Yaeno Muteki",
+    "skill": "Nakayama Racecourse ×",
+    "uma_id": 1114,
+    "support_card_id": 10058,
+    "skill_id": 200043
+  },
+  {
+    "date": "2026-12-28",
+    "uma": "Vodka",
+    "support-card": "[My Umadol Way ☆] Smart Falcon",
+    "skill": "Front Runner Corners ◎",
+    "uma_id": 1008,
+    "support_card_id": 30017,
+    "skill_id": 201251
+  },
+  {
+    "date": "2026-12-29",
+    "uma": "Silence Suzuka",
+    "support-card": "[Tracen Academy] Riko Kashimoto",
+    "skill": "Hakodate Racecourse ◎",
+    "uma_id": 1002,
+    "support_card_id": 10060,
+    "skill_id": 200091
+  },
+  {
+    "date": "2026-12-30",
+    "uma": "Mejiro Ardan",
+    "support-card": "[Lamplit Training of a Witch-to-Be] Sweep Tosho",
+    "skill": "All-Seeing Eyes",
+    "uma_id": 1071,
+    "support_card_id": 20023,
+    "skill_id": 201441
+  },
+  {
+    "date": "2026-12-31",
+    "uma": "Mr. C.B.",
+    "support-card": "[Tracen Academy] Super Creek",
+    "skill": "Hanshin Racecourse ×",
+    "uma_id": 1057,
+    "support_card_id": 10019,
+    "skill_id": 200053
+  }
+]

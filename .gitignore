@@ -6,4 +6,3 @@ node_modules/
 dist/
 .vscode/
 output/
-public/assets/data/daily-history.json

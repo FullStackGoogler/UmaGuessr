@@ -102,3 +102,9 @@ export function buildEmojiRow(wonAttempt, maxAttempts) {
     const used = wonAttempt - 1;
     return '🟡'.repeat(used) + '🟢' + unused.repeat(maxAttempts - wonAttempt);
 }
+
+export function showDataError(message) {
+    document.getElementById('loading').style.display = 'none';
+    document.getElementById('error').style.display = 'block';
+    document.getElementById('error').textContent = message;
+}

@@ -1,4 +1,5 @@
-import { getTodayKeyEST, seededShuffle, normalize, buildEmojiRow } from '../shared/script.js';
+import { getTodayKeyEST, normalize, buildEmojiRow, showDataError } from '../shared/script.js';
+import { resolveDaily, modeConfig, loadDailyHistory } from '../shared/pools.js';
 import { initTopbar } from '../shared/topbar.js';
 import { initFooter } from '../shared/footer.js';
 
@@ -6,6 +7,7 @@ import { initFooter } from '../shared/footer.js';
 
 let allChars = [];
 let allImages = [];
+let dailyHistory = null; // null = couldn't be loaded
 let currentChar = null;
 let currentImages = null;
 let attempt = 0;
@@ -18,72 +20,28 @@ let lastWonAttempt = -1;
 const MAX_ATTEMPTS = 6;
 const UMA_DAILY_KEY = 'umaguessr_uma_daily';
 const UMA_STATS_KEY = 'umaguessr_uma_stats';
-const UMA_START_DATE = '2026-05-05T12:00:00Z';
 
 // ─── DATA LOADING ──────────────────────────────────────────────────
 
 async function loadData() {
-    // migrateLocalStorage();
     try {
-        const [infoRes, imgRes] = await Promise.all([
+        const [infoRes, imgRes, historyData] = await Promise.all([
             fetch('/assets/data/umaInfos.json'),
-            fetch('/assets/data/umaImages.json')
+            fetch('/assets/data/umaImages.json'),
+            loadDailyHistory()
         ]);
         allChars = await infoRes.json();
         allImages = await imgRes.json();
+        dailyHistory = historyData;
 
         document.getElementById('loading').style.display = 'none';
         checkUmaDailyStatus();
         autoStart();
     } catch (e) {
         console.log(e);
-        document.getElementById('loading').style.display = 'none';
-        document.getElementById('error').style.display = 'block';
-        document.getElementById('error').textContent = 'Could not load character data.';
+        showDataError('Could not load character data.');
     }
 }
-
-// function migrateLocalStorage() {
-//     // keep the more recent
-//     const oldDaily = localStorage.getItem('umaguessr_daily');
-//     const newDaily = localStorage.getItem('umaguessr_uma_daily');
-
-//     if (oldDaily) {
-//         const oldParsed = JSON.parse(oldDaily);
-//         if (!newDaily) {
-//             localStorage.setItem('umaguessr_uma_daily', oldDaily);
-//         } else {
-//             const newParsed = JSON.parse(newDaily);
-//             if (oldParsed.dateKey > newParsed.dateKey) {
-//                 localStorage.setItem('umaguessr_uma_daily', oldDaily);
-//             }
-//         }
-//         localStorage.removeItem('umaguessr_daily');
-//     }
-
-//     // merge via combining counts, then deleting the deprecated keys
-//     const oldStats = localStorage.getItem('umaguessr_stats');
-//     const newStats = localStorage.getItem('umaguessr_uma_stats');
-
-//     if (oldStats) {
-//         const o = JSON.parse(oldStats);
-//         if (!newStats) {
-//             localStorage.setItem('umaguessr_uma_stats', oldStats);
-//         } else {
-//             const n = JSON.parse(newStats);
-//             const merged = {
-//                 played: (o.played || 0) + (n.played || 0),
-//                 wins: (o.wins || 0) + (n.wins || 0),
-//                 losses: (o.losses || 0) + (n.losses || 0),
-//                 streak: Math.max(o.streak || 0, n.streak || 0),
-//                 maxStreak: Math.max(o.maxStreak || 0, n.maxStreak || 0),
-//                 dist: o.dist.map((v, i) => (v || 0) + (n.dist[i] || 0)),
-//             };
-//             localStorage.setItem('umaguessr_uma_stats', JSON.stringify(merged));
-//         }
-//         localStorage.removeItem('umaguessr_stats');
-//     }
-// }
 
 // ─── AUTO START ──────────────────────────────────────────────────
 
@@ -100,11 +58,9 @@ function autoStart() {
 
 // ─── UMA DAILY LOGIC ──────────────────────────────────────────────────
 
+// Today's row in daily-history.json is the answer; if the row is missing, resolveDaily picks with the same function the GitHub Action uses. null = id no longer in the data.
 function getDailyUma() {
-    const key = getTodayKeyEST();
-    const days = Math.floor((new Date(key + 'T12:00:00Z') - new Date(UMA_START_DATE)) / 86400000);
-    const shuffled = seededShuffle(allChars, Math.floor(days / allChars.length) + 1);
-    return shuffled[days % allChars.length];
+    return resolveDaily(modeConfig('uma'), allChars, dailyHistory, getTodayKeyEST());
 }
 
 function checkUmaDailyStatus() {
@@ -135,6 +91,7 @@ function saveUmaDailyResult(won, attemptNum) {
 function startUmaDaily() {
     gameMode = 'daily';
     currentChar = getDailyUma();
+    if (!currentChar) return showDataError("Could not find today's Uma. Please try again later.");
     beginGame();
 }
 
@@ -172,6 +129,7 @@ function showCompletedUmaDaily() {
     const saved = getUmaDailySave();
     gameMode = 'daily';
     currentChar = getDailyUma();
+    if (!currentChar) return showDataError("Could not find today's Uma. Please try again later."); //TODO: Should this ever happen?
     const imgEntry = allImages.find(x => x.web_id === currentChar.id);
     currentImages = imgEntry ? imgEntry.images : null;
     attempt = saved.won ? saved.attemptNum - 1 : MAX_ATTEMPTS - 1;
@@ -432,13 +390,13 @@ function showResult(correct, isReplay = false) {
     if (shareBtn) shareBtn.addEventListener('click', shareResult);
 
     const playSupportBtn = document.getElementById('play-support-btn');
-    if (playSupportBtn) playSupportBtn.addEventListener('click', () => { window.location.href = '/support.html'; });
+    if (playSupportBtn) playSupportBtn.addEventListener('click', () => { window.location.href = '/support'; });
 
     const playSkillBtn = document.getElementById('play-skill-btn');
-    if (playSkillBtn) playSkillBtn.addEventListener('click', () => { window.location.href = '/skill.html'; });
+    if (playSkillBtn) playSkillBtn.addEventListener('click', () => { window.location.href = '/skill'; });
 
     const playInfiniteBtn = document.getElementById('play-infinite-btn');
-    if (playInfiniteBtn) playInfiniteBtn.addEventListener('click', () => { window.location.href = '/uma.html?mode=infinite'; });
+    if (playInfiniteBtn) playInfiniteBtn.addEventListener('click', () => { window.location.href = '/uma?mode=infinite'; });
 }
 
 function getSupportDailySave() {

@@ -638,6 +638,17 @@ audio {
 .result-banner.wrong h2 { color: var(--pink-dark); }
 .result-banner p { font-size: 0.9rem; color: var(--text-muted); }
 
+.result-banner-bottom {
+    padding: 0.9rem 1.5rem;
+    border-top: 1px solid var(--border);
+}
+
+.result-banner-bottom p {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--pink-dark);
+}
+
 .result-char {
     display: flex;
     gap: 1.25rem;

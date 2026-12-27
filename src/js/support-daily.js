@@ -1,10 +1,13 @@
-import { getTodayKeyEST, seededShuffle, normalize, buildEmojiRow } from '../shared/script.js';
+import { getTodayKeyEST, normalize, buildEmojiRow, showDataError } from '../shared/script.js';
+import { resolveDaily, modeConfig, loadDailyHistory, fetchJsonOrNull } from '../shared/pools.js';
 import { initTopbar } from '../shared/topbar.js';
 import { initFooter } from '../shared/footer.js';
 
 // ─── STATE ──────────────────────────────────────────────────
 
 let allCards = [];
+let skillsById = new Map(); // skill_id -> skill, for the gold skill hint
+let dailyHistory = null;
 let currentCard = null;
 let cardImage = null;
 let attempt = 0;
@@ -17,31 +20,28 @@ let lastWonAttempt = -1;
 const MAX_ATTEMPTS = 6;
 const SUPPORT_DAILY_KEY = 'umaguessr_support_daily';
 const SUPPORT_STATS_KEY = 'umaguessr_support_stats';
-const SUPPORT_START_DATE = '2026-05-21T12:00:00Z';
 
 const PIXEL_SIZES = [150, 100, 75, 50, 25, 15];
-
-//TODO: Cards that are currently not on Global, update as needed
-const EXCLUDED_CARD_IDS = new Set([
-    30106, 30105, 30104, 30103, 30102, 30067, 30061, 30060, 30059, 30058,
-    30053, 20049, 20048, 20044, 20033, 10081
-]);
 
 // ─── DATA LOADING ──────────────────────────────────────────────────
 
 async function loadData() {
     try {
-        const res = await fetch('/assets/data/supportCards.json');
+        const [res, skillsData, historyData] = await Promise.all([
+            fetch('/assets/data/supportCards.json'),
+            fetchJsonOrNull('/assets/data/skills.json'),
+            loadDailyHistory()
+        ]);
         allCards = await res.json();
-        allCards = allCards.filter(c => !EXCLUDED_CARD_IDS.has(c.game_id));
+        allCards = allCards.filter(modeConfig('support-card').filter);
+        skillsById = new Map((skillsData || []).map(s => [s.skill_id, s]));
+        dailyHistory = historyData;
 
         document.getElementById('loading').style.display = 'none';
         checkSupportDailyStatus();
         autoStart();
     } catch (e) {
-        document.getElementById('loading').style.display = 'none';
-        document.getElementById('error').style.display = 'block';
-        document.getElementById('error').textContent = 'Could not load support card data.';
+        showDataError('Could not load support card data.');
     }
 }
 
@@ -61,10 +61,7 @@ function autoStart() {
 // ─── SUPPORT DAILY LOGIC ──────────────────────────────────────────────────
 
 function getDailySupportCard() {
-    const key = getTodayKeyEST();
-    const days = Math.floor((new Date(key + 'T12:00:00Z') - new Date(SUPPORT_START_DATE)) / 86400000);
-    const shuffled = seededShuffle(allCards, Math.floor(days / allCards.length) + 1);
-    return shuffled[days % allCards.length];
+    return resolveDaily(modeConfig('support-card'), allCards, dailyHistory, getTodayKeyEST());
 }
 
 function checkSupportDailyStatus() {
@@ -111,6 +108,7 @@ function getCardImageUrl(card) {
 function startSupportDaily() {
     gameMode = 'daily';
     currentCard = getDailySupportCard();
+    if (!currentCard) return showDataError("Could not find today's card. Please try again later.");
     beginGame();
 }
 
@@ -147,6 +145,7 @@ function showCompletedSupportDaily() {
     const saved = getSupportDailySave();
     gameMode = 'daily';
     currentCard = getDailySupportCard();
+    if (!currentCard) return showDataError("Could not find today's card. Please try again later.");
     attempt = saved.won ? saved.attemptNum - 1 : MAX_ATTEMPTS - 1;
     lastWonAttempt = saved.won ? saved.attemptNum : -1;
     showResult(saved.won, true);
@@ -211,32 +210,48 @@ function markDot(idx, type) {
     if (d) d.className = `dot ${type}`;
 }
 
+function lockedHint(remaining) {
+    return `<div class="clue-content hint-locked">? — unlocks in ${remaining} guess${remaining === 1 ? '' : 'es'}</div>`;
+}
+
+// Gold skill(s) the card can give: icon + name, looked up by id in skills.json
+function getGoldSkillsHTML(card) {
+    const ids = card.gold_skills || [];
+    if (!ids.length) return `<div class="clue-content">This card has no gold skill.</div>`;
+
+    const skills = ids.map(id => skillsById.get(id)).filter(Boolean);
+    if (!skills.length) return `<div class="clue-content">Could not load skill info.</div>`;
+
+    return skills.map(s => `
+        <div class="gold-skill" style="display:flex;align-items:center;gap:8px;margin-top:6px;">
+            <img src="https://assets.umaguessr.com/skill-icons/${s.icon_id}.png" alt="" class="skill-icon-img" style="width:36px;height:36px;flex:none;" />
+            <span class="clue-content">${s.skill_name}</span>
+        </div>`).join('');
+}
+
 function renderHints() {
     const hintsContainer = document.getElementById('hints-container');
-    const rarityUnlocked = attempt >= 2;
-    const typingUnlocked = attempt >= 4;
+    const typingUnlocked = attempt >= 2;
+    const goldUnlocked = attempt >= 4;
 
-    const rarity = rarityUnlocked ? getCardRarity(currentCard) : null;
     const typing = typingUnlocked ? currentCard.typing : null;
 
-    const rarityContent = rarityUnlocked
-        ? `<img src="/assets/support-rarity/${rarity}.png" alt="${rarity}" class="hint-img" />`
-        : `<div class="clue-content hint-locked">? — unlocks in ${2 - attempt} guess${2 - attempt === 1 ? '' : 'es'}</div>`;
+    const goldContent = goldUnlocked ? getGoldSkillsHTML(currentCard) : lockedHint(4 - attempt);
 
     const typingContent = typingUnlocked
         ? `<img src="/assets/support-type/${typing}.png" alt="${typing}" class="hint-img" />`
-        : `<div class="clue-content hint-locked">? — unlocks in ${4 - attempt} guess${4 - attempt === 1 ? '' : 'es'}</div>`;
+        : lockedHint(2 - attempt);
    
     hintsContainer.innerHTML = `
         <div class="clue-card">
             <div class="clue-row">
                 <div>
-                    <div class="clue-label">Rarity</div>
-                    ${rarityContent}
-                </div>
-                <div>
                     <div class="clue-label">Typing</div>
                     ${typingContent}
+                </div>
+                <div>
+                    <div class="clue-label">Gold Skill</div>
+                    ${goldContent}
                 </div>
             </div>
         </div>
@@ -385,13 +400,13 @@ function showResult(correct, isReplay = false) {
     if (shareBtn) shareBtn.addEventListener('click', shareResult);
 
     const playUmaBtn = document.getElementById('play-uma-btn');
-    if (playUmaBtn) playUmaBtn.addEventListener('click', () => { window.location.href = '/uma.html'; });
+    if (playUmaBtn) playUmaBtn.addEventListener('click', () => { window.location.href = '/uma'; });
 
     const playSkillBtn = document.getElementById('play-skill-btn');
-    if (playSkillBtn) playSkillBtn.addEventListener('click', () => { window.location.href = '/skill.html'; });
+    if (playSkillBtn) playSkillBtn.addEventListener('click', () => { window.location.href = '/skill'; });
 
     const playInfiniteBtn = document.getElementById('play-infinite-btn');
-    if (playInfiniteBtn) playInfiniteBtn.addEventListener('click', () => { window.location.href = '/support.html?mode=infinite'; });
+    if (playInfiniteBtn) playInfiniteBtn.addEventListener('click', () => { window.location.href = '/support?mode=infinite'; });
 }
 
 function getUmaDailySave() {

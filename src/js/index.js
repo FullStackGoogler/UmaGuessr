@@ -80,13 +80,13 @@ function injectInfiniteModal() {
     document.getElementById('close-infinite-btn').addEventListener('click', closeInfiniteModal);
     el.addEventListener('click', e => { if (e.target === el) closeInfiniteModal(); });
     document.getElementById('infinite-uma-btn').addEventListener('click', () => {
-        window.location.href = '/uma.html?mode=infinite';
+        window.location.href = '/uma?mode=infinite';
     });
     document.getElementById('infinite-support-btn').addEventListener('click', () => {
-        window.location.href = '/support.html?mode=infinite';
+        window.location.href = '/support?mode=infinite';
     });
     document.getElementById('infinite-skill-btn').addEventListener('click', () => {
-        window.location.href = '/skill.html?mode=infinite';
+        window.location.href = '/skill?mode=infinite';
     });
 }
 
@@ -114,13 +114,13 @@ async function init() {
     checkDailyStatuses();
 
     document.getElementById('uma-daily-btn').addEventListener('click', () => {
-        window.location.href = '/uma.html';
+        window.location.href = '/uma';
     });
     document.getElementById('support-daily-btn').addEventListener('click', () => {
-        window.location.href = '/support.html';
+        window.location.href = '/support';
     });
     document.getElementById('skill-daily-btn').addEventListener('click', () => {
-        window.location.href = '/skill.html';
+        window.location.href = '/skill';
     });
     document.getElementById('infinite-btn').addEventListener('click', openInfiniteModal);
 }

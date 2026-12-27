@@ -337,7 +337,7 @@ function showResult(correct, isReplay = false) {
 
     const bannerClass = correct ? 'correct' : 'wrong';
     const bannerTitle = correct ? `Correct! 🎉` : `The answer was...`;
-    const bannerSub = correct ? `You got it on attempt ${attempt + 1}!` : `Better luck next time!`;
+    const bannerSub = correct ? `You got it on attempt ${attempt + 1}!` : '';
     const modeTag = gameMode === 'daily'
         ? `<div class="result-mode-tag support-tag">🃏 Support Card Daily</div>`
         : `<div class="result-mode-tag infinite">∞ Infinite Mode</div>`;
@@ -366,7 +366,7 @@ function showResult(correct, isReplay = false) {
         ${modeTag}
         <div class="result-banner ${bannerClass}">
             <h2>${bannerTitle}</h2>
-            <p>${bannerSub}</p>
+            ${bannerSub ? `<p>${bannerSub}</p>` : ''}
         </div>
         <div class="result-card-img-wrap">
             <canvas id="result-card-canvas" width="450" height="600" class="reveal-card-img"></canvas>
@@ -375,6 +375,7 @@ function showResult(correct, isReplay = false) {
             <h3>${getCardDisplayName(currentCard)}</h3>
             <p class="result-card-meta">${getCardRarity(currentCard)} · ${currentCard.typing}</p>
         </div>
+        ${correct ? '' : `<div class="result-banner wrong result-banner-bottom"><p>Better luck next time!</p></div>`}
         ${dailyFooterHTML}
     `;
 

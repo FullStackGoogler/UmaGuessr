@@ -307,7 +307,7 @@ function showResult(correct, isReplay = false) {
 
     const bannerClass = correct ? 'correct' : 'wrong';
     const bannerTitle = correct ? `Correct! 🎉` : `The answer was...`;
-    const bannerSub = correct ? `You got it on attempt ${attempt + 1}!` : `Better luck next time!`;
+    const bannerSub = correct ? `You got it on attempt ${attempt + 1}!` : '';
     const modeTag = gameMode === 'daily'
         ? `<div class="result-mode-tag skill-tag">🎯 Skill Daily</div>`
         : `<div class="result-mode-tag infinite">∞ Infinite Mode</div>`;
@@ -336,7 +336,7 @@ function showResult(correct, isReplay = false) {
         ${modeTag}
         <div class="result-banner ${bannerClass}">
             <h2>${bannerTitle}</h2>
-            <p>${bannerSub}</p>
+            ${bannerSub ? `<p>${bannerSub}</p>` : ''}
         </div>
         <div class="result-skill">
             <img src="https://assets.umaguessr.com/skill-icons/${currentSkill.icon_id}.png"
@@ -346,6 +346,7 @@ function showResult(correct, isReplay = false) {
                 <p>${currentSkill.description}</p>
             </div>
         </div>
+        ${correct ? '' : `<div class="result-banner wrong result-banner-bottom"><p>Better luck next time!</p></div>`}
         ${dailyFooterHTML}
     `;
 

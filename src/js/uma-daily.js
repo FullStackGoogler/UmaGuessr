@@ -329,7 +329,7 @@ function showResult(correct, isReplay = false) {
     const racewearImg = getRacewearImage();
     const bannerClass = correct ? 'correct' : 'wrong';
     const bannerTitle = correct ? `Correct! 🎉` : `The answer was...`;
-    const bannerSub = correct ? `You got it on attempt ${attempt + 1}!` : `Better luck next time!`;
+    const bannerSub = correct ? `You got it on attempt ${attempt + 1}!` : '';
     const modeTag = gameMode === 'daily'
         ? `<div class="result-mode-tag">📅 Uma Musume Daily</div>`
         : `<div class="result-mode-tag infinite">∞ Infinite Mode</div>`;
@@ -371,7 +371,7 @@ function showResult(correct, isReplay = false) {
         ${modeTag}
         <div class="result-banner ${bannerClass}">
             <h2>${bannerTitle}</h2>
-            <p>${bannerSub}</p>
+            ${bannerSub ? `<p>${bannerSub}</p>` : ''}
         </div>
         <div class="result-char">
             ${c.sns_icon ? `<img src="${c.sns_icon}" alt="${c.name_en}" />` : ''}
@@ -383,6 +383,7 @@ function showResult(correct, isReplay = false) {
         </div>
         ${racewearImg ? `<img class="reveal-img" src="${racewearImg}" alt="Racewear" />` : ''}
         <div class="hints-summary">${hintsHTML}</div>
+        ${correct ? '' : `<div class="result-banner wrong result-banner-bottom"><p>Better luck next time!</p></div>`}
         ${dailyFooterHTML}
     `;
 

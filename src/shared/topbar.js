@@ -53,21 +53,6 @@ export async function initTopbar(config = {}) {
                     <h2>How to Play</h2>
 
                     <div class="howto-content" id="howto-content">
-                        <p><strong><span class="howto-new">New!</span> Guess the Skill</strong></p>
-                        <br>
-                        <p>
-                            You have <strong>6 attempts</strong> to guess the  Skill. Letters are
-                            initially hidden and progressively get revealed with each guess. 
-                            Spaces, numbers, and special characters are always shown. Additional hints
-                            are revealed at Guess #3 and #5.
-                        </p>
-                        <br>
-                        <p>
-                            Currently includes skills released on Global as of <strong>May 18th, 2026</strong>.
-                        </p>
-
-                        <br><hr><br>
-
                         <p><strong>Guess the Uma Musume</strong></p>
                         <br>
                         <p>
@@ -81,7 +66,7 @@ export async function initTopbar(config = {}) {
                         </p>
                         <br>
                         <p>
-                            Currently updated up to <strong>Admire Groove (Original)</strong>.
+                            Currently updated up to <strong>Rose Kingdom</strong>.
                         </p>
 
                         <br><hr><br>
@@ -95,7 +80,22 @@ export async function initTopbar(config = {}) {
                         </p>
                         <br>
                         <p> 
-                            Currently updated up to <strong>[Dear Mr. C.B.] Mr. C.B. (SSR Wit)</strong>.
+                            Currently includes skills released on Global as of <strong>December 28th, 2026</strong>.
+                        </p>
+
+                        <br><hr><br>
+
+                        <p><strong>Guess the Skill</strong></p>
+                        <br>
+                        <p>
+                            You have <strong>6 attempts</strong> to guess the  Skill. Letters are
+                            initially hidden and progressively get revealed with each guess. 
+                            Spaces, numbers, and special characters are always shown. Additional hints
+                            are revealed at Guess #3 and #5.
+                        </p>
+                        <br>
+                        <p>
+                            Currently includes skills released on Global as of <strong>December 28th, 2026</strong>.
                         </p>
 
                         <br><hr><br>

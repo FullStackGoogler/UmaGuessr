@@ -13,7 +13,7 @@ export const MODES = [
         toEntry: (u) => ({ id: u.game_id, name: u.name_en, addedOn: u['added-on'] ?? null }),
     },
     {
-        mode: 'support-card', nameKey: 'support-card', idKey: 'game_id', file: 'supportCards.json',
+        mode: 'support-card', nameKey: 'support-card', idKey: 'support_card_id', file: 'supportCards.json',
         filter: (c) => !EXCLUDED_CARD_IDS.has(c.game_id),
         toEntry: (c) => ({
             id: c.game_id,

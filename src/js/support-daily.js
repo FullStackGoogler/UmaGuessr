@@ -1,5 +1,6 @@
 import { getTodayKeyEST, normalize, buildEmojiRow, showDataError } from '../shared/script.js';
 import { resolveDaily, modeConfig, loadDailyHistory, fetchJsonOrNull } from '../shared/pools.js';
+import { showOneTimeNotice } from '../shared/notice.js';
 import { initTopbar } from '../shared/topbar.js';
 import { initFooter } from '../shared/footer.js';
 
@@ -581,6 +582,24 @@ async function init() {
     document.getElementById('skip-btn').addEventListener('click', skipAttempt);
 
     await loadData();
+
+    showOneTimeNotice({
+        id: 'support-ssr-overhaul-2026-12',
+        title: 'Support Card Daily Overhaul',
+        html: `
+            <div class="notice-body">
+                <p>I have decided to only include <strong>SSRs</strong> for the foreseeable future, for two reasons:</p>
+                <ul class="update-list">
+                    <li>Global is coming to a point where people will run full SSR decks, so SRs and Rs only become more and more irrelevant, making it harder to recognize newer releases.</li>
+                    <li>This also helps reduce the options so you'll see newer cards a bit more frequently.</li>
+                </ul>
+                <p>Because everything is an SSR now, the hints have been adjusted accordingly:</p>
+                <ul class="update-list">
+                    <li><strong>1st Hint</strong> – Typing</li>
+                    <li><strong>2nd Hint</strong> – The Gold Skill(s) that can be given</li>
+                </ul>
+            </div>`,
+    });
 }
 
 init();

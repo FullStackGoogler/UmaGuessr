@@ -1,0 +1,38 @@
+name: Update daily history
+
+on:
+  schedule:
+    - cron: '19 3,15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write   # lets the last step start the deploy workflow
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fill in upcoming days
+        run: node .github/scripts/update-daily-history.mjs
+      - name: Commit if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- public/assets/data/daily-history.json; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/assets/data/daily-history.json
+          git commit -m "Update daily history"
+          git pull --rebase
+          git push
+          # Pushes made with the default token don't trigger deploy.yml, so start it directly
+          gh workflow run deploy.yml --ref "$GITHUB_REF_NAME"

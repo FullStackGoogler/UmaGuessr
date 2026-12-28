@@ -1321,3 +1321,12 @@ audio {
     background: linear-gradient(135deg, #7ab648, #4d8c1e);
     box-shadow: 0 4px 14px rgba(77, 140, 30, 0.3);
 }
+
+.notice-body p,
+.notice-body ul {
+    margin-top: 0.75rem;
+}
+
+.notice-body > :first-child {
+    margin-top: 0;
+}

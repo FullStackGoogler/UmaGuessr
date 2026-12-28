@@ -1,8 +1,8 @@
-venv/
-misc-data/
-scripts/
+/venv/
+/misc-data/
+/scripts/
 .DS_Store
-node_modules/
-dist/
-.vscode/
-output/
+/node_modules/
+/dist/
+/.vscode/
+/output/

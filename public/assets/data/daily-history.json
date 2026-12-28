@@ -2143,29 +2143,20 @@
   },
   {
     "date": "2026-12-29",
-    "uma": "Silence Suzuka",
-    "support-card": "[Tracen Academy] Riko Kashimoto",
-    "skill": "Hakodate Racecourse ◎",
-    "uma_id": 1002,
-    "support_card_id": 10060,
-    "skill_id": 200091
+    "uma": "Aston Machan",
+    "support-card": "[Uchronia Architect] Biwa Hayahide",
+    "skill": "Dignified Empress",
+    "uma_id": 1087,
+    "support_card_id": 30113,
+    "skill_id": 101802111
   },
   {
     "date": "2026-12-30",
-    "uma": "Mejiro Ardan",
-    "support-card": "[Lamplit Training of a Witch-to-Be] Sweep Tosho",
-    "skill": "All-Seeing Eyes",
-    "uma_id": 1071,
-    "support_card_id": 20023,
-    "skill_id": 201441
-  },
-  {
-    "date": "2026-12-31",
-    "uma": "Mr. C.B.",
-    "support-card": "[Tracen Academy] Super Creek",
-    "skill": "Hanshin Racecourse ×",
-    "uma_id": 1057,
-    "support_card_id": 10019,
-    "skill_id": 200053
+    "uma": "Daring Heart",
+    "support-card": "[Make These Feelings Reach You!] Bamboo Memory",
+    "skill": "Vanguard Spirit",
+    "uma_id": 1112,
+    "support_card_id": 30094,
+    "skill_id": 201191
   }
 ]

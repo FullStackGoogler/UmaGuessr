@@ -2,7 +2,7 @@ name: Update daily history
 
 on:
   schedule:
-    - cron: '19 3,6,9,12,15 * * *' # 10:19PM - 1:19AM - 4:19AM - 7:19AM - 10:19AM ET
+    - cron: '19 3,15,21,24 * * *' # 10:19PM - 10:19AM - 4:19PM - 7:19PM ET
   workflow_dispatch:
 
 permissions:

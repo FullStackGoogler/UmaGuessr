@@ -2,12 +2,12 @@ name: Update daily history
 
 on:
   schedule:
-    - cron: '19 3,15 * * *'
+    - cron: '19 3,15 * * *' # 10:19AM - 10:19PM ET
   workflow_dispatch:
 
 permissions:
   contents: write
-  actions: write   # lets the last step start the deploy workflow
+  actions: write   # Lets the last step start the deploy workflow
 
 jobs:
   update:

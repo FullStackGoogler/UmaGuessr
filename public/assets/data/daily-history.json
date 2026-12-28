@@ -2158,5 +2158,14 @@
     "uma_id": 1112,
     "support_card_id": 30094,
     "skill_id": 201191
+  },
+  {
+    "date": "2026-12-31",
+    "uma": "Rulership",
+    "support-card": "[Ah, Such Majesty] Daiichi Ruby",
+    "skill": "One True Color",
+    "uma_id": 1145,
+    "support_card_id": 30114,
+    "skill_id": 110381
   }
 ]

@@ -1,0 +1,8 @@
+name = "umaguessr-history-trigger"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = false
+
+# Cron triggers use UTC: 05:19 and 17:19 UTC = 12:19 AM and 12:19 PM Eastern in winter (1:19 AM / 1:19 PM in summer)
+[triggers]
+crons = ["19 5,17 * * *"]

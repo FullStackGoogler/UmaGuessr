@@ -1,13 +1,15 @@
 name: Update daily history
 
 on:
-  schedule:
-    - cron: '15 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
   actions: write   # Lets the last step start the deploy workflow
+
+concurrency:
+  group: daily-history
+  cancel-in-progress: false
 
 jobs:
   update:

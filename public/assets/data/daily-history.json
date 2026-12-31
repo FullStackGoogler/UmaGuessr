@@ -2185,5 +2185,14 @@
     "uma_id": 1019,
     "support_card_id": 30117,
     "skill_id": 210281
+  },
+  {
+    "date": "2027-01-03",
+    "uma": "Epiphaneia",
+    "support-card": "[It's on the House] Manhattan Cafe",
+    "skill": "Shadow Break",
+    "uma_id": 1141,
+    "support_card_id": 30110,
+    "skill_id": 900161
   }
 ]

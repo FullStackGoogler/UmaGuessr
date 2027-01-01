@@ -2194,5 +2194,14 @@
     "uma_id": 1141,
     "support_card_id": 30110,
     "skill_id": 900161
+  },
+  {
+    "date": "2027-01-04",
+    "uma": "Daiwa Scarlet",
+    "support-card": "[Twinkle in Your Eyes ∞] El Condor Pasa",
+    "skill": "Frenzied End Closers",
+    "uma_id": 1009,
+    "support_card_id": 30102,
+    "skill_id": 200821
   }
 ]
